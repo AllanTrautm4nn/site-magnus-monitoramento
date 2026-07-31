@@ -1,0 +1,54 @@
+/* ==========================================================
+   TIPOGRAFIA
+========================================================== */
+
+body {
+    font-family: var(--font-primary);
+    color: var(--text-primary);
+    background-color: var(--color-black);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--text-primary);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+h3 {
+    font-size: clamp(1.4rem, 2vw, 2rem);
+}
+
+p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+strong {
+    color: var(--color-gold);
+}
+
+.container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+

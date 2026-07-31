@@ -1,0 +1,58 @@
+/* ==========================================================
+   VARIÁVEIS GLOBAIS
+========================================================== */
+
+:root {
+    /* Cores principais */
+    --color-black: #050505;
+    --color-dark: #111111;
+    --color-graphite: #1b1b1b;
+
+    --color-gold: #d4af37;
+    --color-gold-light: #f2c94c;
+    --color-gold-dark: #a67c00;
+
+    --color-white: #ffffff;
+    --color-gray-light: #d6d6d6;
+    --color-gray: #8f8f8f;
+
+    --color-whatsapp: #25d366;
+    --color-whatsapp-hover: #1ebe5d;
+
+    /* Cores de texto */
+    --text-primary: var(--color-white);
+    --text-secondary: var(--color-gray-light);
+    --text-muted: var(--color-gray);
+
+    /* Tipografia */
+    --font-primary: "Montserrat", Arial, sans-serif;
+
+    /* Larguras */
+    --container-width: 1200px;
+
+    /* Espaçamentos */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 3rem;
+    --spacing-xxl: 5rem;
+
+    /* Bordas */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-full: 999px;
+
+    /* Sombras */
+    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
+    --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.35);
+    --shadow-gold: 0 0 25px rgba(212, 175, 55, 0.25);
+
+    /* Transições */
+    --transition-default: 0.3s ease;
+
+    /* Camadas */
+    --z-header: 1000;
+    --z-menu: 1100;
+}

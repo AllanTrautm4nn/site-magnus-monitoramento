@@ -1,0 +1,157 @@
+.footer{
+    bbackground:red;
+    color:#fff;
+    margin-top:0px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1.5fr 1.4fr;
+    gap:50px;
+    padding:60px 0;
+    align-items:start;
+}
+
+.footer-coluna h3{
+    margin-bottom:20px;
+    font-size:1.4rem;
+}
+
+.footer-logo{
+    width:170px;
+    height:auto;
+    margin-bottom:20px;
+}
+
+.footer-empresa p,
+.footer-links a,
+.footer-contato p,
+.footer-contato a{
+    color:#d1d5db;
+    line-height:1.8;
+    text-decoration:none;
+}
+
+.footer-links{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.footer-links a:hover{
+    color:#ffffff;
+}
+
+.footer-mapa iframe{
+    width:100%;
+    height:220px;
+    border:none;
+    border-radius:12px;
+}
+
+.footer-orcamento{
+    border-top:1px solid rgba(255,255,255,.1);
+    border-bottom:1px solid rgba(255,255,255,.1);
+
+    padding:35px 0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:30px;
+}
+
+.footer-bottom{
+    padding:20px 0;
+}
+
+.footer-bottom-conteudo{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-bottom a{
+    color:#d1d5db;
+    text-decoration:none;
+}
+
+.footer-bottom a:hover{
+    color:#fff;
+}
+
+.footer-empresa{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    text-align:left;
+}
+
+.footer-logo{
+    display:block;
+    margin:0 0 24px 0;
+}
+
+.footer-empresa p{
+    max-width:320px;
+    margin:0;
+}
+
+
+.footer-orcamento .btn-primary{
+
+    background:linear-gradient(135deg,#c89b3c,#f3d27a);
+
+    color:#111827;
+
+    border:2px solid #f3d27a;
+
+    padding:16px 32px;
+
+    min-width:340px;
+
+    text-align:center;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    border-radius:12px;
+
+    transition:.3s ease;
+
+    box-shadow:0 0 20px rgba(243,210,122,.35);
+
+}
+
+.footer-contato a[href^="mailto:"]{
+    white-space:nowrap;
+}
+
+.footer-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.footer-item a{
+    white-space:nowrap;
+    font-size:0.9rem;
+}
+
+.footer-contato{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.footer-item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:0;
+}
+
+.footer-item + .footer-item{
+    margin-top:16px;
+}

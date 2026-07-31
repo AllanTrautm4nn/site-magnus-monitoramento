@@ -1,0 +1,12 @@
+LOGOS PADRONIZADOS — MAGNUS MONITORAMENTO
+
+Todos os arquivos possuem:
+- SVG vetorial
+- viewBox uniforme: 0 0 1000 300
+- proporção preservada, sem deformação
+- conteúdo centralizado
+- fundo externo transparente
+- nomes de arquivos padronizados
+- otimização para uso na web
+
+Observação: alguns logotipos possuem fundo próprio como parte do arquivo original (por exemplo, Garen, Speedrite e HiLook). Esse fundo foi preservado para não alterar a identidade visual da marca.

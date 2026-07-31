@@ -1,0 +1,57 @@
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.site-header {
+    width: 100%;
+    background-color: var(--color-dark);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.header-container {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    margin-left: 16px;
+}
+
+.main-navigation a {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color var(--transition-default);
+}
+
+.main-navigation a:hover,
+.main-navigation a.active {
+    color: var(--color-gold);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.mobile-menu-button {
+    display: none;
+}

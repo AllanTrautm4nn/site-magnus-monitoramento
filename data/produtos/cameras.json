@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "ativo": true,
+        "marca": "Intelbras",
+        "modelo": "VIP 1230 B G5",
+        "categoria": "Câmeras",
+
+        "imagens": [
+            "images/produtos/cameras/intelbras-vip-1230-b-g5-01.png",
+            "images/produtos/cameras/intelbras-vip-1230-b-g5-02.png",
+            "images/produtos/cameras/intelbras-vip-1230-b-g5-03.png",
+            "images/produtos/cameras/intelbras-vip-1230-b-g5-04.png"
+        ],
+
+        "descricao_curta": "Ideal para monitoramento residencial e comercial com imagens em alta definição.",
+
+        "descricao": "A Intelbras VIP 1230 B G5 é uma câmera IP desenvolvida para quem busca segurança e qualidade de imagem. Com resolução Full HD, visão noturna e construção resistente para ambientes internos e externos, é indicada para residências, empresas, condomínios e estabelecimentos comerciais que necessitam de monitoramento confiável durante 24 horas."
+    },
+
+    {
+        "id": 2,
+        "ativo": true,
+        "marca": "Hikvision",
+        "modelo": "DS-2CD1023G0E-I",
+        "categoria": "Câmeras",
+
+        "imagens": [
+            "images/produtos/cameras/ds-2cd1023g0e-i-01.webp",
+            "images/produtos/cameras/ds-2cd1023g0e-i-02.webp",
+            "images/produtos/cameras/ds-2cd1023g0e-i-03.webp"
+        ],
+
+        "descricao_curta": "Ideal para monitoramento residencial e comercial com imagens em alta definição.",
+
+        "descricao": "Câmera IP Full HD com visão noturna e proteção IP67 para ambientes internos e externos."
+    }
+]
