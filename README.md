@@ -1,90 +1,100 @@
-# Magnus Monitoramento: site institucional e catálogo
+<p align="center">
+  <img src="images/logo/magnus-escudo-128.webp" alt="Magnus Monitoramento logo" width="96">
+</p>
 
-Site da **Magnus Monitoramento**, empresa de segurança eletrônica em Dourados (MS).
-Apresenta os serviços (CFTV, alarmes, cerca elétrica, motores de portão, controle de acesso, interfone e rede estruturada), um catálogo de produtos com filtro por categoria e um fluxo de orçamento que termina no WhatsApp.
+<p align="center">
+  <b>English</b> · <a href="README.pt-BR.md">Português</a>
+</p>
 
-🔗 **No ar:** [magnusmonitoramento.com.br](https://magnusmonitoramento.com.br)
+# Magnus Monitoramento: business website and product catalog
 
-![Página inicial](docs/screenshots/home-desktop.jpg)
+Website for **Magnus Monitoramento**, an electronic security company in Dourados, Mato Grosso do Sul, Brazil.
+It presents the company's services (CCTV, alarms, electric fences, gate motors, access control, intercoms and structured cabling), a product catalog with category filters and a quote flow that ends in WhatsApp.
 
-| Catálogo | Produto | Celular |
+The site content is in Portuguese, since it serves local customers.
+
+🔗 **Live:** [magnusmonitoramento.com.br](https://magnusmonitoramento.com.br)
+
+![Home page](docs/screenshots/home-desktop.jpg)
+
+| Catalog | Product | Mobile |
 |---|---|---|
-| ![Catálogo](docs/screenshots/produtos.jpg) | ![Produto](docs/screenshots/produto.jpg) | ![Celular](docs/screenshots/home-mobile.jpg) |
+| ![Catalog](docs/screenshots/produtos.jpg) | ![Product](docs/screenshots/produto.jpg) | ![Mobile](docs/screenshots/home-mobile.jpg) |
 
-## Destaques
+## Highlights
 
-- **HTML, CSS e JavaScript puros**, sem framework, com CSS modular (um arquivo por seção) empacotado em `site.min.css`.
-- **SEO local:** title e description por página, Open Graph e Twitter Card, `sitemap.xml`, `robots.txt`, URLs amigáveis (`/empresa`, `/produtos/intelbras-vhd-1520`) e dados estruturados JSON-LD (`LocalBusiness`, `BreadcrumbList`, área de atendimento com 15 cidades).
-- **Desempenho:** imagens em WebP com `srcset` (480 / 960 px), `loading="lazy"`, pré-carregamento da imagem principal e fonte carregada sem bloquear a página.
-- **Acessibilidade:** link "pular para o conteúdo", `aria-*` no menu e nas seções, foco visível e respeito a `prefers-reduced-motion`.
-- **Responsivo:** pensado do celular ao desktop, com menu mobile.
-- **Catálogo dinâmico:** lista e filtro por categoria com página de detalhe, galeria e versões leves das fotos.
-- **Orçamento pelo WhatsApp:** o formulário monta a mensagem e abre a conversa já preenchida.
-- **LGPD:** página de Política de Privacidade.
+- **Vanilla HTML, CSS and JavaScript**, no framework. The CSS is split into one file per section and bundled into `site.min.css`.
+- **Local SEO:** a title and description for every page, Open Graph and Twitter Card, `sitemap.xml`, `robots.txt`, clean URLs (`/empresa`, `/produtos/intelbras-vhd-1520`) and JSON-LD structured data (`LocalBusiness`, `BreadcrumbList`, a service area with 15 cities).
+- **Performance:** WebP images with `srcset` (480 / 960 px), `loading="lazy"`, a preloaded hero image and non-blocking font loading.
+- **Accessibility:** a "skip to content" link, `aria-*` attributes on the menu and sections, visible focus and support for `prefers-reduced-motion`.
+- **Responsive:** designed from phone to desktop, with a mobile menu.
+- **Dynamic catalog:** a product list with category filters and a detail page with a gallery and lightweight image versions.
+- **WhatsApp quotes:** the form builds the message and opens the chat already filled in.
+- **LGPD:** a privacy policy page, following Brazil's data protection law.
 
-## Estrutura
+## Project structure
 
 ```
-├── index.html                 Página inicial
-├── empresa.html               Quem somos
-├── servicos.html              Serviços e perguntas frequentes
-├── produtos.html              Catálogo com filtros
-├── produto.html               Detalhe de produto (por ?id=)
-├── produtos/*.html            Páginas de produto já geradas (URL amigável)
-├── contato.html               Canais, mapa e formulário de orçamento
+├── index.html                 Home page
+├── empresa.html               About the company
+├── servicos.html              Services and FAQ
+├── produtos.html              Catalog with filters
+├── produto.html               Product details (by ?id=)
+├── produtos/*.html            Pre-rendered product pages (clean URLs)
+├── contato.html               Contact channels, map and quote form
 ├── politica-de-privacidade.html
 ├── css/
-│   ├── style.css              Ponto de entrada: importa os módulos abaixo
+│   ├── style.css              Entry point that imports the modules below
 │   ├── variables.css … responsive.css
-│   └── site.min.css           Pacote final usado pelas páginas
+│   └── site.min.css           Final bundle used by the pages
 ├── js/
-│   ├── main.js                Menu, cabeçalho, ano no rodapé, dados da empresa
-│   ├── util.js                Funções comuns e acesso à API (com modo estático)
-│   ├── produtos.js            Lista e filtros do catálogo
-│   ├── produto.js             Página de detalhe e galeria
-│   └── contato.js             Formulário de orçamento → WhatsApp
-├── data/                      Catálogo em JSON para o modo estático
-├── images/                    Logo, fotos, marcas e produtos
-├── docs/screenshots/          Imagens deste README
+│   ├── main.js                Menu, header, footer year, company data
+│   ├── util.js                Shared helpers and API access (with static mode)
+│   ├── produtos.js            Catalog list and filters
+│   ├── produto.js             Product page and gallery
+│   └── contato.js             Quote form → WhatsApp
+├── data/                      Catalog in JSON for static mode
+├── images/                    Logo, photos, brands and products
+├── docs/                      README screenshots and repository cover image
 ├── sitemap.xml · robots.txt · favicon.ico
 ```
 
-## Como rodar no computador
+## Running locally
 
-Precisa do [Node.js](https://nodejs.org) instalado.
+You need [Node.js](https://nodejs.org) installed.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Abra http://localhost:3000. O servidor local entende as URLs sem `.html`, igual ao site no ar.
+Open http://localhost:3000. The local server handles URLs without `.html`, just like the live site.
 
-### Modo estático
+### Static mode
 
-Em produção, o catálogo vem de uma API (`/api/produtos`, `/api/categorias`).
-Quando a API não responde (rodando localmente, por exemplo), o `js/util.js` lê os mesmos dados da pasta `data/`. Assim o projeto funciona completo em qualquer servidor de arquivos.
+In production, the catalog comes from an API (`/api/produtos`, `/api/categorias`).
+When the API doesn't respond (when running locally, for example), `js/util.js` reads the same data from the `data/` folder. This way the project works fully on any static file server.
 
-Para atualizar o catálogo estático, substitua `data/produtos.json` e `data/categorias.json`.
+To update the static catalog, replace `data/produtos.json` and `data/categorias.json`.
 
-### Editar o CSS
+### Editing the CSS
 
-Edite os arquivos separados em `css/` e gere o pacote final:
+Edit the separate files in `css/` and build the final bundle:
 
 ```bash
 npm run build:css
 ```
 
-Depois troque o `?v=` do `site.min.css` nas páginas para o navegador baixar a versão nova.
+Then change the `?v=` of `site.min.css` in the pages so browsers download the new version.
 
-## Tecnologias
+## Tech stack
 
 HTML5 · CSS3 (custom properties, grid, flexbox) · JavaScript (ES2017+) · JSON-LD · esbuild · Cloudflare
 
-## Autor
+## Author
 
-Desenvolvido por **Allan Trautmann** · [GitHub](https://github.com/AllanTrautm4nn)
+Built by **Allan Trautmann** · [GitHub](https://github.com/AllanTrautm4nn)
 
 ---
 
-© 2026 Magnus Monitoramento. Marcas e logotipos de fabricantes pertencem aos seus donos e aparecem apenas para indicar os equipamentos com que a empresa trabalha. O conteúdo e a identidade visual da Magnus não podem ser reutilizados sem autorização.
+© 2026 Magnus Monitoramento. Manufacturer brands and logos belong to their owners and appear only to show the equipment the company works with. Magnus content and visual identity may not be reused without permission.
