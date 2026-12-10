@@ -1,0 +1,476 @@
+{
+  "total": 17,
+  "produtos": [
+    {
+      "id": 12,
+      "ativo": true,
+      "marca": "HIKVISION",
+      "modelo": "AX PRO",
+      "categoria": "alarmes",
+      "categoria_rotulo": "Alarmes",
+      "slug": "hikvision-ax-pro",
+      "imagens": [
+        "images/produtos/alarmes/hikvision-ax-pro-04.jpg",
+        "images/produtos/alarmes/hikvision-ax-pro-05.jpg",
+        "images/produtos/alarmes/hikvision-ax-pro-06.jpg"
+      ],
+      "descricao_curta": "O sistema AX PRO da Hikvision é uma solução avançada de segurança que integra intrusão e vídeo em uma única plataforma.",
+      "descricao": "Conectividade: Suporte a redes TCP/IP, Wi-Fi e GPRS/3G/4G.Alcance e Segurança: Protocolos sem fio Tri-X e CAM-X com alcance de até 2.000 metros em campo aberto e criptografia AES-128.Capacidade: Conexão de até 64 zonas ou saídas sem fio, incluindo PIRCAMs (sensores com câmera), sirenes, repetidores e controles.\nGerenciamento: Compatibilidade total com as plataformas Hik-Connect e Hik-ProConnect para visualização de vídeos ao vivo e notificações em tempo real.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/alarmes/hikvision-ax-pro-04-w480.webp",
+          "srcset": "/images/produtos/alarmes/hikvision-ax-pro-04-w480.webp 480w, /images/produtos/alarmes/hikvision-ax-pro-04-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/alarmes/hikvision-ax-pro-05-w480.webp",
+          "srcset": "/images/produtos/alarmes/hikvision-ax-pro-05-w480.webp 480w, /images/produtos/alarmes/hikvision-ax-pro-05-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/alarmes/hikvision-ax-pro-06-w480.webp",
+          "srcset": "/images/produtos/alarmes/hikvision-ax-pro-06-w480.webp 480w, /images/produtos/alarmes/hikvision-ax-pro-06-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "ativo": true,
+      "marca": "INTELBRAS",
+      "modelo": "AMT 2018 E  SMART",
+      "categoria": "alarmes",
+      "categoria_rotulo": "Alarmes",
+      "slug": "intelbras-amt-2018-e-smart",
+      "imagens": [
+        "images/produtos/alarmes/intelbras-amt-2018-e-smart-01.png",
+        "images/produtos/alarmes/intelbras-amt-2018-e-smart-02.png"
+      ],
+      "descricao_curta": "Central de alarme monitorada com capacidade para até 48 zonas (24 com fio e 24 sem fio).",
+      "descricao": "Capacidade de Zonas: Suporta até 48 zonas, divididas em 24 zonas com fio (com o uso de até 4 teclados) e 24 zonas sem fio.\nSupervisionamento Smart: Monitora o status de bateria, abertura, fechamento e ausência de sensores e controles sem fio, mesmo com o sistema desarmado.\nConectividade Avançada: Possui porta Ethernet integrada para programação, reporte de eventos para dois servidores distintos, acesso via nuvem e atualização remota de firmware.\nComunicação Celular Opcional: Compatível com módulos de expansão GSM/GPRS (XG 2G, XG 3G e XG 4G) e módulo de linha telefônica (FXO 8000).Segurança Reforçada: Função anti-jamming que protege contra interferências maliciosas na frequência de comunicação dos dispositivos sem fio.\nPartições e Automação: Permite dividir o sistema em até 2 partições reais e conta com 2 saídas PGM para acionar dispositivos externos (como portões ou lâmpadas).Gestão por App: Totalmente compatível com o aplicativo AMT Mobile para arme, desarme e acompanhamento de eventos em tempo real.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/alarmes/intelbras-amt-2018-e-smart-01-w480.webp",
+          "srcset": "/images/produtos/alarmes/intelbras-amt-2018-e-smart-01-w480.webp 480w, /images/produtos/alarmes/intelbras-amt-2018-e-smart-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/alarmes/intelbras-amt-2018-e-smart-02-w480.webp",
+          "srcset": "/images/produtos/alarmes/intelbras-amt-2018-e-smart-02-w480.webp 480w"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "ativo": true,
+      "marca": "INTELBRAS",
+      "modelo": "AMT 2018 E/EG",
+      "categoria": "alarmes",
+      "categoria_rotulo": "Alarmes",
+      "slug": "intelbras-amt-2018-e-eg",
+      "imagens": [
+        "images/produtos/alarmes/intelbras-amt-2018-e-eg-05.png",
+        "images/produtos/alarmes/intelbras-amt-2018-e-eg-03.png"
+      ],
+      "descricao_curta": "Central de alarme monitorada com comunicação Ethernet, capacidade para múltiplos dispositivos com fio e sem fio,",
+      "descricao": "A central de alarme AMT 2018 E (incluindo as evoluções da linha Smart) é um sistema de segurança de alta tecnologia e fácil programação. Ela foi desenvolvida para reportar eventos para servidores de monitoramento e nuvem, oferecendo:\nConectividade: Comunicação de dados via Ethernet nativa e suporte a módulos de expansão sem fio ou celular (como 2G, 3G e 4G).\nCapacidade de Zonas: Ampla flexibilidade para divisão de ambientes com zonas mistas (com fio e sem fio).\nControle Remoto: Supervisão de dispositivos, configurações e atualizações de sistema feitas à distância por meio de softwares ou aplicativos de celular.\nAutomação: Saídas PGM programáveis para acionamento de dispositivos externos, como portões ou lâmpadas.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/alarmes/intelbras-amt-2018-e-eg-05-w480.webp",
+          "srcset": "/images/produtos/alarmes/intelbras-amt-2018-e-eg-05-w480.webp 480w, /images/produtos/alarmes/intelbras-amt-2018-e-eg-05-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/alarmes/intelbras-amt-2018-e-eg-03-w480.webp",
+          "srcset": "/images/produtos/alarmes/intelbras-amt-2018-e-eg-03-w480.webp 480w"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "ativo": true,
+      "marca": "INTELBRAS",
+      "modelo": "AMT 4010 SMART",
+      "categoria": "alarmes",
+      "categoria_rotulo": "Alarmes",
+      "slug": "intelbras-amt-4010-smart",
+      "imagens": [
+        "images/produtos/alarmes/intelbras-amt-4010-smart-01.png",
+        "images/produtos/alarmes/intelbras-amt-4010-smart-01.jpg"
+      ],
+      "descricao_curta": "foi projetada para oferecer máxima flexibilidade e segurança avançada em vários tipos de instalações.",
+      "descricao": "Capacidade e Modularidade: Expansível de 10 até 64 zonas e de 3 a 19 saídas PGM, dividida em 4 partições independentes.\nFunção Smart: Supervisão inteligente de sensores sem fio (como os modelos XAS e IVP Smart) na modulação FSK, indicando status de portas/janelas abertas ou fechadas e bateria baixa.\nAlcance de Barramento: Permite distância de até 1 km da central até o último periférico via barramento RS485 (topologia em barramento/cascata).Automação: Compatível com módulos expansores com relê para automatizar portões, lâmpadas, cortinas e outros aparelhos.\nConectividade e Monitoramento: Opções de relatórios de eventos para múltiplos destinos IP/empresas de monitoramento, além de programação e configuração por TCP/IP, GPRS, USB ou linha telefônica.\nDispositivos: Suporta múltiplos teclados, receptores e até 128 dispositivos sem fio cadastrados.\nSe precisar, posso detalhar mais sobre: Os módulos de expansão compatíveis (zonas e PGM)O passo a passo de programação básica Os modelos de sensores com a tecnologia Smart.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/alarmes/intelbras-amt-4010-smart-01-w480.webp",
+          "srcset": "/images/produtos/alarmes/intelbras-amt-4010-smart-01-w480.webp 480w, /images/produtos/alarmes/intelbras-amt-4010-smart-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/alarmes/intelbras-amt-4010-smart-01-w480.webp",
+          "srcset": "/images/produtos/alarmes/intelbras-amt-4010-smart-01-w480.webp 480w, /images/produtos/alarmes/intelbras-amt-4010-smart-01-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "ativo": true,
+      "marca": "Intelbras",
+      "modelo": "AMT 8000 LITE",
+      "categoria": "alarmes",
+      "categoria_rotulo": "Alarmes",
+      "slug": "intelbras-amt-8000-lite",
+      "imagens": [
+        "images/produtos/alarmes/intelbras-amt-8000-lite-02.png",
+        "images/produtos/alarmes/intelbras-amt-8000-lite-03.png"
+      ],
+      "descricao_curta": "AMT 8000 LITE é uma central de alarme sem fio com suporte a 64 zonas, 16 partições, sirene integrada e conexão Ethernet",
+      "descricao": "Tecnologia sem fio avançada: Todos os acessórios da linha comunicam-se de forma criptografada e bidirecional com a central.\nPartições e gerenciamento: Permite dividir o imóvel em até 16 áreas independentes, aceitando até 98 controles remotos e 16 sirenes ou teclados.\nComunicação flexível: Conexão principal via cabo Ethernet (nuvem/monitoramento) e expansão opcional para chips de operadora (2G, 3G ou 4G) por meio de módulos dedicados.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/alarmes/intelbras-amt-8000-lite-02-w480.webp",
+          "srcset": "/images/produtos/alarmes/intelbras-amt-8000-lite-02-w480.webp 480w"
+        },
+        {
+          "pequena": "images/produtos/alarmes/intelbras-amt-8000-lite-03-w480.webp",
+          "srcset": "/images/produtos/alarmes/intelbras-amt-8000-lite-03-w480.webp 480w, /images/produtos/alarmes/intelbras-amt-8000-lite-03-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "ativo": true,
+      "marca": "Intelbras",
+      "modelo": "VHD 1520",
+      "categoria": "cameras",
+      "categoria_rotulo": "Câmeras",
+      "slug": "intelbras-vhd-1520",
+      "imagens": [
+        "images/produtos/cameras/intelbras-vhd-1520-01.webp",
+        "images/produtos/cameras/intelbras-vhd-1520-01.jpg"
+      ],
+      "descricao_curta": "Câmera de Segurança Intelbras VHD 1520 Dome Multi-HD 5MP, Lente 2.8mm, Infravermelho 20m e Menu OSD.",
+      "descricao": "A Câmera Intelbras VHD 1520 da série 1000 oferece alta definição de imagem com resolução de 5 Megapixels (Ultra HD), ideal para monitoramentos que exigem riqueza de detalhes como identificação facial e captação de objetos à distância.\nEquipada com uma lente de 2.8 mm, ela proporciona um amplo ângulo de visão horizontal de 110°, garantindo a cobertura de grandes ambientes com uma única câmera. Seu iluminador infravermelho inteligente tem alcance de até 20 metros no escuro total, ativando o modo preto e branco automaticamente quando falta luminosidade no local\n.O modelo conta com a flexibilidade da tecnologia Multi-HD (compatível com HDCVI, AHD, HDTVI e analógico) e traz o recurso de Menu OSD, que permite realizar configurações e ajustes finos de imagem diretamente na tela de instalação. Além disso, possui circuito integrado de proteção contra surtos de tensão, assegurando maior durabilidade e estabilidade para o sinal de vídeo e alimentação.",
+      "subcategorias": [
+        {
+          "id": 1,
+          "slug": "alta-qualidade",
+          "nome": "Alta qualidade",
+          "descricao": "Acabamento e desempenho acima da média"
+        },
+        {
+          "id": 2,
+          "slug": "custo-beneficio",
+          "nome": "Custo-benefício",
+          "descricao": "Bom resultado pelo preço"
+        },
+        {
+          "id": 3,
+          "slug": "residencial",
+          "nome": "Residencial",
+          "descricao": "Uso em casas e apartamentos"
+        }
+      ],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/cameras/intelbras-vhd-1520-01-w480.webp",
+          "srcset": "/images/produtos/cameras/intelbras-vhd-1520-01-w480.webp 480w, /images/produtos/cameras/intelbras-vhd-1520-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/cameras/intelbras-vhd-1520-01-w480.webp",
+          "srcset": "/images/produtos/cameras/intelbras-vhd-1520-01-w480.webp 480w, /images/produtos/cameras/intelbras-vhd-1520-01-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "ativo": true,
+      "marca": "Intelbras",
+      "modelo": "NVD 1408 AM",
+      "categoria": "dvrs",
+      "categoria_rotulo": "Dvrs",
+      "slug": "intelbras-nvd-1408-am",
+      "imagens": [
+        "images/produtos/dvrs/intelbras-nvd-1408-am-01.webp",
+        "images/produtos/dvrs/intelbras-nvd-1408-am-01.jpg"
+      ],
+      "descricao_curta": "Gravador digital de vídeo em rede (NVR) de 8 canais com suporte a resoluções de até 4K",
+      "descricao": "O NVD 1408 AM é um gravador de vídeo em rede projetado para projetos de CFTV IP de alto desempenho. Ele gerencia até 8 câmeras IP com visualização e gravação em Ultra HD (4K).O modelo conta com compressão de vídeo H.265+, o que reduz significativamente o uso de banda e otimiza o espaço de armazenamento no disco rígido. Oferece suporte a criptografia avançada de áudio e vídeo, adequação às normas de privacidade, além de compatibilidade com protocolos de mercado como o RTMP para transmissões ao vivo. É uma solução ideal para residências, comércios e empresas que buscam um sistema de monitoramento confiável, de fácil instalação e excelente custo-benefício.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/dvrs/intelbras-nvd-1408-am-01-w480.webp",
+          "srcset": "/images/produtos/dvrs/intelbras-nvd-1408-am-01-w480.webp 480w, /images/produtos/dvrs/intelbras-nvd-1408-am-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/dvrs/intelbras-nvd-1408-am-01-w480.webp",
+          "srcset": "/images/produtos/dvrs/intelbras-nvd-1408-am-01-w480.webp 480w, /images/produtos/dvrs/intelbras-nvd-1408-am-01-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "ativo": true,
+      "marca": "Intelbras",
+      "modelo": "NVD 1432 AM",
+      "categoria": "dvrs",
+      "categoria_rotulo": "Dvrs",
+      "slug": "intelbras-nvd-1432-am",
+      "imagens": [
+        "images/produtos/dvrs/intelbras-nvd-1432-am-03.png",
+        "images/produtos/dvrs/intelbras-nvd-1432-am-05.png"
+      ],
+      "descricao_curta": "é um gravador digital de vídeo em rede (NVR) de alta performance para até 32 canais IP. Ele suporta resolução 4K",
+      "descricao": "O NVR Intelbras NVD 1432 AM foi desenvolvido para extrair o desempenho máximo de sistemas de CFTV IP.\nPrincipais Características Capacidade de Canais: Suporta até 32 câmeras IP conectadas via rede.\nResolução Máxima: Gravação e reprodução em ultra definição 4K (8 MP).Compressão de Vídeo: Tecnologias H.265+ e H.265, que reduzem o consumo de banda e espaço de armazenamento.\nArmazenamento: Compatibilidade com 2 discos rígidos (HD) padrão SATA.\nConectividade: Porta de rede Gigabit (10/100/1000 Mbps) e acesso remoto simplificado via aplicativo móvel ou Intelbras Cloud.\nFacilidade de Instalação: Reconhecimento automático de câmeras IP na rede utilizando protocolos como ONVIF.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/dvrs/intelbras-nvd-1432-am-03-w480.webp",
+          "srcset": "/images/produtos/dvrs/intelbras-nvd-1432-am-03-w480.webp 480w, /images/produtos/dvrs/intelbras-nvd-1432-am-03-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/dvrs/intelbras-nvd-1432-am-05-w480.webp",
+          "srcset": "/images/produtos/dvrs/intelbras-nvd-1432-am-05-w480.webp 480w, /images/produtos/dvrs/intelbras-nvd-1432-am-05-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "ativo": true,
+      "marca": "Intelbras",
+      "modelo": "NVD 1516",
+      "categoria": "dvrs",
+      "categoria_rotulo": "Dvrs",
+      "slug": "intelbras-nvd-1516",
+      "imagens": [
+        "images/produtos/dvrs/intelbras-nvd-1516-01.png",
+        "images/produtos/dvrs/intelbras-nvd-1516-02.png"
+      ],
+      "descricao_curta": "é um gravador digital de vídeo em rede  para 16 canais IP. inteligência artificial para detecção de pessoas e veiculos.",
+      "descricao": "O NVD 1516 da Intelbras é um NVR robusto desenvolvido para gerenciar e gravar imagens de até 16 câmeras IP.\nResolução Ultra HD: Suporta visualização e gravação em resoluções de até 12 megapixels, garantindo detalhes nítidos.\nInteligência Artificial: Conta com detecção inteligente de pessoas e veículos, além de suporte a funções de linha e cerca virtual.\nCapacidade de Armazenamento: Compatível com o uso de discos rígidos (HDs) SATA para gravação contínua.\nAcesso Remoto: Permite o monitoramento em tempo real via computadores, tablets ou smartphones por meio dos aplicativos e plataformas da marca.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/dvrs/intelbras-nvd-1516-01-w480.webp",
+          "srcset": "/images/produtos/dvrs/intelbras-nvd-1516-01-w480.webp 480w, /images/produtos/dvrs/intelbras-nvd-1516-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/dvrs/intelbras-nvd-1516-02-w480.webp",
+          "srcset": "/images/produtos/dvrs/intelbras-nvd-1516-02-w480.webp 480w"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "ativo": true,
+      "marca": "CONTEL",
+      "modelo": "FORZA OPEN 250",
+      "categoria": "motores",
+      "categoria_rotulo": "Motores de Portão",
+      "slug": "contel-forza-open-250",
+      "imagens": [
+        "images/produtos/motores/contel-forza-open-250-02.png",
+        "images/produtos/motores/contel-forza-open-250-05.png"
+      ],
+      "descricao_curta": "Automatizador Deslizante com acionamento por Cremalheira ou Corrente para portões até 500kg.  ​",
+      "descricao": "O Contel Forza Open R250 foi projetado para elevar o padrão de eficiência em portões residenciais. Com foco no acesso facilitado e na configuração ágil, o modelo \"Open\" simplifica o trabalho do instalador e o uso do morador no dia a dia.Construção Mecânica e Durabilidade: Seu gabinete é estruturado com materiais de alta resistência física e térmica, incluindo uma carenagem protetora contra intempéries e raios UV. Internamente, o sistema conta com mancais de rolamento e coroa em liga metálica premium, minimizando folgas causadas pelo desgaste natural e estendendo drasticamente o tempo de vida útil do produto.\nDesempenho e Tecnologia: O grande diferencial de desempenho está no motor desenvolvido em parceria com a Weg, sinônimo de eficiência energética e estabilidade. A tração por cremalheira, combinada ao sistema interno de redução ligado por correia de alta resistência, proporciona movimentos fluidos, precisos e com emissão mínima de ruídos.\nSegurança e Controle: O equipamento opera com frequência de 433 MHz e incorpora uma central eletrônica de comando que gerencia o fim de curso mecânico com precisão. Isso assegura paradas exatas, maior proteção antichoque e uma operação estável a cada ciclo de abertura e fechamento",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/motores/contel-forza-open-250-02-w480.webp",
+          "srcset": "/images/produtos/motores/contel-forza-open-250-02-w480.webp 480w, /images/produtos/motores/contel-forza-open-250-02-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/motores/contel-forza-open-250-05-w480.webp",
+          "srcset": "/images/produtos/motores/contel-forza-open-250-05-w480.webp 480w, /images/produtos/motores/contel-forza-open-250-05-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "ativo": true,
+      "marca": "GAREN",
+      "modelo": "BV DUO",
+      "categoria": "motores",
+      "categoria_rotulo": "Motores de Portão",
+      "slug": "garen-bv-duo",
+      "imagens": [
+        "images/produtos/motores/garen-bv-duo-01.png",
+        "images/produtos/motores/garen-bv-duo-03.png"
+      ],
+      "descricao_curta": "Ideal para residências e comércios, oferece excelente custo-benefício, robustez e praticidade",
+      "descricao": "O motor basculante BV Duo da Garen foi projetado para otimizar a automação de portões basculantes residenciais e comerciais.\nVersatilidade Estrutural: Possui sistema de acionamento e motoredutor desacoplados, permitindo montagem simétrica (do lado esquerdo ou direito do portão).Resistência e Refrigeração: Sua carcaça em alumínio injetado conta com design aletado, o que melhora a dissipação de calor e aumenta a vida útil do equipamento em uso contínuo.\nComponentes Reforçados: Trilha, porca de acionamento e rabicho mais robustos, garantindo estabilidade mecânica e menor desgaste das peças móveis.\nDesempenho: Disponível em diferentes opções de potência (como 1/3 HP e 1/2 HP) e versões de velocidade convencional ou Speed, atende a fluxos variados de ciclos por hora com abertura suave e segura",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/motores/garen-bv-duo-01-w480.webp",
+          "srcset": "/images/produtos/motores/garen-bv-duo-01-w480.webp 480w, /images/produtos/motores/garen-bv-duo-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/motores/garen-bv-duo-03-w480.webp",
+          "srcset": "/images/produtos/motores/garen-bv-duo-03-w480.webp 480w"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "ativo": true,
+      "marca": "GAREN",
+      "modelo": "KDZ 1/4",
+      "categoria": "motores",
+      "categoria_rotulo": "Motores de Portão",
+      "slug": "garen-kdz-1-4",
+      "imagens": [
+        "images/produtos/motores/garen-kdz-1-4-01.png",
+        "images/produtos/motores/garen-kdz-1-4-02.png"
+      ],
+      "descricao_curta": "Automatizador deslizante residencial de 1/4 HP para portões de até 500 kg, com 20 ciclos por hora",
+      "descricao": "O motor para portão deslizante Garen KDZ 1/4 foi desenvolvido para uso em residências, unindo durabilidade, excelente custo-benefício e segurança. Sua estrutura conta com chassi e tampa do redutor em alumínio, o que protege o equipamento contra impactos moderados e corrosão decorrente de fatores externos.\nO modelo suporta folhas de portão de até 500 kg, realiza em média 20 ciclos (abertura e fechamento) por hora, e possui tempo de abertura de aproximadamente 10,5 segundos. Conta também com sistema de destravamento manual por chave exclusiva para maior segurança em caso de falta de energia elétrica, além de proteção térmica que evita o superaquecimento do motor em usos recorrentes.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/motores/garen-kdz-1-4-01-w480.webp",
+          "srcset": "/images/produtos/motores/garen-kdz-1-4-01-w480.webp 480w, /images/produtos/motores/garen-kdz-1-4-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/motores/garen-kdz-1-4-02-w480.webp",
+          "srcset": "/images/produtos/motores/garen-kdz-1-4-02-w480.webp 480w, /images/produtos/motores/garen-kdz-1-4-02-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "ativo": true,
+      "marca": "GAREN",
+      "modelo": "KDZ TSi Pro 1/2 HP",
+      "categoria": "motores",
+      "categoria_rotulo": "Motores de Portão",
+      "slug": "garen-kdz-tsi-pro-1-2-hp",
+      "imagens": [
+        "images/produtos/motores/garen-kdz-tsi-pro-1-2-hp-01.png",
+        "images/produtos/motores/garen-kdz-tsi-pro-1-2-hp-02.png"
+      ],
+      "descricao_curta": "indicado para portões residenciais e comerciais pesados de até 800 kg",
+      "descricao": "Desenvolvido para atender a demandas de alto fluxo e exigência estrutural, o Garen KDZ TSi Pro 1/2 entrega potência robusta combinada com um inversor de frequência de última geração.\nPrincipais Características Técnicas: Capacidade de Peso: Suporta portões de até 800 kg.Velocidade: Tempo de abertura de 4 segundos (variável conforme o ajuste de percurso e peso do portão).Ciclos por Hora: Até 70 ciclos de abertura e fechamento por hora.\nCentral Eletrônica TSi Pro: Equipada com cooler de refrigeração para dissipação de calor, chave seletora de tensão e controle de corrente.\nConectividade Inteligente: Compatível com o dispositivo Wi-Fi Garen Setup, permitindo programações e acionamento remoto pelo celular via aplicativo G-Smart 4.0.Integração Expandida: Possui saídas dedicadas para placas de acessórios (como módulos de luz de garagem, travas magnéticas e sinaleiras).",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/motores/garen-kdz-tsi-pro-1-2-hp-01-w480.webp",
+          "srcset": "/images/produtos/motores/garen-kdz-tsi-pro-1-2-hp-01-w480.webp 480w, /images/produtos/motores/garen-kdz-tsi-pro-1-2-hp-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/motores/garen-kdz-tsi-pro-1-2-hp-02-w480.webp",
+          "srcset": "/images/produtos/motores/garen-kdz-tsi-pro-1-2-hp-02-w480.webp 480w, /images/produtos/motores/garen-kdz-tsi-pro-1-2-hp-02-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "ativo": true,
+      "marca": "PPA",
+      "modelo": "DZ EURUS 1000",
+      "categoria": "motores",
+      "categoria_rotulo": "Motores de Portão",
+      "slug": "ppa-dz-eurus-1000",
+      "imagens": [
+        "images/produtos/motores/ppa-dz-eurus-1000-01.png",
+        "images/produtos/motores/ppa-dz-eurus-1000-03.png"
+      ],
+      "descricao_curta": "Automatizador deslizante para portões de até 1000 kg, com alta resistência, funcionamento estável e abertura rapida",
+      "descricao": "O motor deslizante DZ Eurus 1000 foi desenvolvido para garantir força, durabilidade e segurança em portões de grande porte de até 1000 kg.\nDesempenho: Suporta dezenas de ciclos por hora com operação estável.\nTecnologia: Conta com sistema de fim de curso híbrido ou digital para maior precisão no fechamento e abertura.\nEstrutura: Possui engrenagem externa resistente e coroa interna projetada para reduzir o atrito, garantindo uma vida útil prolongada mesmo em locais comerciais ou residenciais exigentes.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/motores/ppa-dz-eurus-1000-01-w480.webp",
+          "srcset": "/images/produtos/motores/ppa-dz-eurus-1000-01-w480.webp 480w, /images/produtos/motores/ppa-dz-eurus-1000-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/motores/ppa-dz-eurus-1000-03-w480.webp",
+          "srcset": "/images/produtos/motores/ppa-dz-eurus-1000-03-w480.webp 480w, /images/produtos/motores/ppa-dz-eurus-1000-03-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "ativo": true,
+      "marca": "PPA",
+      "modelo": "DZ STARK 650 JETFLEX",
+      "categoria": "motores",
+      "categoria_rotulo": "Motores de Portão",
+      "slug": "ppa-dz-stark-650-jetflex",
+      "imagens": [
+        "images/produtos/motores/ppa-dz-stark-650-jetflex-03.png",
+        "images/produtos/motores/ppa-dz-stark-650-jetflex-02.png"
+      ],
+      "descricao_curta": "DZ Stark 650 JetFlex é um motor para portão deslizante de até 650 kg com tecnologia  JetFlex.abertura de até 5 segundos",
+      "descricao": "desenvolvido para residências e condomínios de médio fluxo que exigem agilidade e segurança, o DZ Stark 650 Jet Flex combina um conjunto mecânico robusto com alta tecnologia eletrônica.\nDesempenho e Velocidade: Equipado com motor trifásico de 1/3 HP operando via central com inversor de frequência (Triflex), atinge até 5800 RPM e executa ciclos de abertura/fechamento em média de 4 a 5,5 segundos (dependendo da cremalheira Z14 ou Z18 e do ajuste de desaceleração).Estrutura Resistente: Conta com redutor de velocidade 1:30, coroa interna em nylon com alma metálica e engrenagem externa em alumínio, o que garante durabilidade mecânica e resistência ao desgaste diário.\nConforto e Segurança: Oferece rampas de suavização no início e fim do movimento (Soft Start/Stop), funcionamento silencioso, sistema de fim de curso híbrido/digital e destravamento manual por chave Yale para quedas de energia. Suporta até 25 ciclos de acionamento por hora.",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/motores/ppa-dz-stark-650-jetflex-03-w480.webp",
+          "srcset": "/images/produtos/motores/ppa-dz-stark-650-jetflex-03-w480.webp 480w"
+        },
+        {
+          "pequena": "images/produtos/motores/ppa-dz-stark-650-jetflex-02-w480.webp",
+          "srcset": "/images/produtos/motores/ppa-dz-stark-650-jetflex-02-w480.webp 480w, /images/produtos/motores/ppa-dz-stark-650-jetflex-02-w960.webp 960w"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "ativo": true,
+      "marca": "INTELBRAS",
+      "modelo": "IVP 5311 MW",
+      "categoria": "sensores",
+      "categoria_rotulo": "Sensores",
+      "slug": "intelbras-ivp-5311-mw",
+      "imagens": [
+        "images/produtos/sensores/intelbras-ivp-5311-mw-04.png",
+        "images/produtos/sensores/intelbras-ivp-5311-mw-06.png"
+      ],
+      "descricao_curta": "O Sensor IVP 5311 MW PET combina três tecnologias avançadas de detecção: pirossensor e imunidade a pets",
+      "descricao": "Tripla Tecnologia: Associa a variação de calor ao deslocamento de massa, o que impede a camuflagem por invasores (como o uso de roupas especiais ou mantas térmicas).Ambientes Semiabertos: Desenvolvido para resistir a variações térmicas comuns em locais como garagens, varandas e galpões.\nImunidade a Animais: Tolera animais de estimação no chão de até 20 kg sem gerar alarmes falsos.\nFunções Extras: Possui conector de engate rápido, proteção contra violação (Tamper) e alta imunidade a interferências eletromagnéticas e de rádio frequência (RFI/EMI).",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/sensores/intelbras-ivp-5311-mw-04-w480.webp",
+          "srcset": "/images/produtos/sensores/intelbras-ivp-5311-mw-04-w480.webp 480w, /images/produtos/sensores/intelbras-ivp-5311-mw-04-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/sensores/intelbras-ivp-5311-mw-06-w480.webp",
+          "srcset": "/images/produtos/sensores/intelbras-ivp-5311-mw-06-w480.webp 480w"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "ativo": true,
+      "marca": "HIkvision",
+      "modelo": "DS-2SE4C225MWG-E/12",
+      "categoria": "speed-dome",
+      "categoria_rotulo": "Speed dome",
+      "slug": "hikvision-ds-2se4c225mwg-e-12",
+      "imagens": [
+        "images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-03.jpg",
+        "images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-01.png",
+        "images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-02.png"
+      ],
+      "descricao_curta": "com duas lentes (bullet fixa e PTZ 25×), tecnologias ColorVu e DarkFighter para baixa luminosidade e IR de 100 metros",
+      "descricao": "A Hikvision DS-2SE4C225MWG-E/12 integra múltiplos canais em um único equipamento robusto para vigilância externa avançada: Conceito TandemVu: Unifica visão geral e zoom dinâmico sem perder o panorama da área monitorada.\nResolução: 2 MP (Full HD 1920 × 1080) tanto para o canal fixo quanto para o PTZ.\nLentes e Zoom: Lente fixa de 2.8 mm (canal bullet) e zoom óptico de 25× com zoom digital de 16× (canal PTZ).Visão Noturna: Infravermelho de até 100 metros e luz branca (ColorVu) de até 30 metros para imagens coloridas à noite.\nInteligência Artificial: Classificação de alvos humanos e de veículos via aprendizado profundo (AcuSense) para reduzir alarmes falsos.\nDesempenho e Alimentaço: Tecnologias DarkFighter para alta sensibilidade noturna, suporte a WDR real, alimentação 12 V DC e PoE+",
+      "subcategorias": [],
+      "imagens_leves": [
+        {
+          "pequena": "images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-03-w480.webp",
+          "srcset": "/images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-03-w480.webp 480w, /images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-03-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-01-w480.webp",
+          "srcset": "/images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-01-w480.webp 480w, /images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-01-w960.webp 960w"
+        },
+        {
+          "pequena": "images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-02-w480.webp",
+          "srcset": "/images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-02-w480.webp 480w, /images/produtos/speed-dome/hikvision-ds-2se4c225mwg-e-12-02-w960.webp 960w"
+        }
+      ]
+    }
+  ]
+}

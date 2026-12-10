@@ -1,0 +1,81 @@
+{
+  "categorias": [
+    {
+      "slug": "cameras",
+      "rotulo": "Câmeras",
+      "ordem": 1,
+      "total": 1,
+      "ativos": 1
+    },
+    {
+      "slug": "alarmes",
+      "rotulo": "Alarmes",
+      "ordem": 2,
+      "total": 5,
+      "ativos": 5
+    },
+    {
+      "slug": "cercas",
+      "rotulo": "Cercas Elétricas",
+      "ordem": 3,
+      "total": 0,
+      "ativos": 0
+    },
+    {
+      "slug": "motores",
+      "rotulo": "Motores de Portão",
+      "ordem": 4,
+      "total": 6,
+      "ativos": 6
+    },
+    {
+      "slug": "sensores",
+      "rotulo": "Sensores",
+      "ordem": 5,
+      "total": 1,
+      "ativos": 1
+    },
+    {
+      "slug": "speed-dome",
+      "rotulo": "Speed dome",
+      "ordem": 6,
+      "total": 1,
+      "ativos": 1
+    },
+    {
+      "slug": "controle-de-acesso",
+      "rotulo": "Controle de Acesso",
+      "ordem": 7,
+      "total": 0,
+      "ativos": 0
+    },
+    {
+      "slug": "nobreaks",
+      "rotulo": "nobreaks",
+      "ordem": 8,
+      "total": 0,
+      "ativos": 0
+    },
+    {
+      "slug": "dvrs",
+      "rotulo": "Dvrs",
+      "ordem": 9,
+      "total": 3,
+      "ativos": 3
+    },
+    {
+      "slug": "conectores",
+      "rotulo": "conectores",
+      "ordem": 10,
+      "total": 0,
+      "ativos": 0
+    },
+    {
+      "slug": "fontes",
+      "rotulo": "fontes",
+      "ordem": 11,
+      "total": 0,
+      "ativos": 0
+    }
+  ]
+}

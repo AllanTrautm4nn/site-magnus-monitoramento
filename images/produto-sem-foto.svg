@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Foto em breve">
+  <rect width="800" height="600" fill="#f3f3f3"/>
+  <g fill="none" stroke="#b8952b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 220h40l22-34h76l22 34h40a24 24 0 0 1 24 24v120a24 24 0 0 1-24 24H300a24 24 0 0 1-24-24V244a24 24 0 0 1 24-24z"/>
+    <circle cx="400" cy="304" r="48"/>
+  </g>
+  <text x="400" y="456" text-anchor="middle" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="600" fill="#6b6b6b" letter-spacing="1">Foto em breve</text>
+</svg>

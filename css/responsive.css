@@ -1,0 +1,228 @@
+
+
+@media (max-width: 980px) {
+
+    .site-header {
+        background: rgba(5, 5, 5, 0.94);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom-color: var(--border-ouro-suave);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .header-container {
+        align-items: center;
+        min-height: var(--altura-header);
+        gap: 10px;
+        padding-block: 6px;
+    }
+
+    .brand {
+        min-height: var(--toque);
+        min-width: 0;
+    }
+
+    .menu-toggle {
+        display: grid;
+        place-items: center;
+        width: var(--toque);
+        height: var(--toque);
+        flex: 0 0 var(--toque);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        background: transparent;
+        color: var(--color-gold);
+        cursor: pointer;
+        z-index: 2;
+    }
+
+    .menu-toggle-traco,
+    .menu-toggle-traco::before,
+    .menu-toggle-traco::after {
+        display: block;
+        width: 18px;
+        height: 2px;
+        background: currentColor;
+        border-radius: 2px;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .menu-toggle-traco {
+        position: relative;
+    }
+
+    .menu-toggle-traco::before,
+    .menu-toggle-traco::after {
+        content: "";
+        position: absolute;
+        left: 0;
+    }
+
+    .menu-toggle-traco::before { top: -6px; }
+    .menu-toggle-traco::after { top: 6px; }
+
+    body.menu-aberto .menu-toggle-traco {
+        background: transparent;
+    }
+
+    body.menu-aberto .menu-toggle-traco::before {
+        top: 0;
+        transform: rotate(45deg);
+    }
+
+    body.menu-aberto .menu-toggle-traco::after {
+        top: 0;
+        transform: rotate(-45deg);
+    }
+
+    .header-painel {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: calc(var(--z-header) + 2);
+        width: min(22rem, calc(100vw - 2.5rem));
+        height: 100dvh;
+        padding:
+            calc(16px + var(--safe-top))
+            20px
+            calc(20px + var(--safe-bottom))
+            calc(20px + var(--safe-left));
+        background: var(--color-graphite);
+        border-right: 1px solid var(--border-ouro-suave);
+        box-shadow: 18px 0 40px rgba(0, 0, 0, 0.45);
+        transform: translateX(-105%);
+        visibility: hidden;
+        transition: transform 0.28s ease, visibility 0.28s ease;
+        overflow-y: auto;
+    }
+
+    body.menu-aberto .header-painel {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .main-navigation {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        margin: 0 0 auto;
+        width: 100%;
+    }
+
+    .main-navigation a {
+        display: flex;
+        align-items: center;
+        min-height: var(--toque);
+        padding: 12px 14px;
+        border-radius: var(--radius-sm);
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--text-secondary);
+    }
+
+    .main-navigation a::after {
+        display: none;
+    }
+
+    .main-navigation a:hover,
+    .main-navigation a:focus-visible,
+    .main-navigation a.active {
+        color: var(--color-gold);
+        background: rgba(212, 175, 55, 0.1);
+    }
+
+    .header-actions {
+        display: flex;
+        width: 100%;
+        margin: 20px 0 0;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+    }
+
+    .header-actions .button {
+        width: 100%;
+        min-height: var(--toque);
+        justify-content: center;
+    }
+
+    .menu-fundo {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: calc(var(--z-header) + 1);
+        background: rgba(0, 0, 0, 0.55);
+    }
+
+    body.menu-aberto .menu-fundo {
+        display: block;
+    }
+
+    body.menu-aberto {
+        overflow: hidden;
+    }
+
+    html.sem-js .menu-toggle {
+        display: none;
+    }
+
+    html.sem-js .header-painel {
+        position: static;
+        transform: none;
+        visibility: visible;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        background: none;
+        border: 0;
+        box-shadow: none;
+        overflow: visible;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .brand-logo {
+        height: clamp(32px, 9vw, 40px);
+    }
+
+    .header-actions .button {
+        font-size: 0.9rem;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .brand-slogan {
+        display: none;
+    }
+
+    .footer-marca-slogan {
+        letter-spacing: 0.12em;
+    }
+
+    .contato-painel {
+        padding: 1rem;
+    }
+
+    .canal {
+        padding: 12px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .main-navigation a,
+    .header-painel,
+    .menu-toggle-traco,
+    .menu-toggle-traco::before,
+    .menu-toggle-traco::after {
+        transition: none;
+    }
+
+}

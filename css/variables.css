@@ -1,12 +1,19 @@
-/* ==========================================================
-   VARIÁVEIS GLOBAIS
-========================================================== */
+
+@font-face {
+    font-family: "Montserrat Reserva";
+    src: local("Arial"), local("ArialMT"), local("Roboto"), local("Helvetica");
+    size-adjust: 113%;
+    ascent-override: 85%;
+    descent-override: 22%;
+    line-gap-override: 0%;
+}
 
 :root {
-    /* Cores principais */
+
     --color-black: #050505;
-    --color-dark: #111111;
-    --color-graphite: #1b1b1b;
+    --color-dark: #0d0d0d;
+    --color-graphite: #151515;
+    --color-graphite-light: #1d1d1d;
 
     --color-gold: #d4af37;
     --color-gold-light: #f2c94c;
@@ -19,18 +26,58 @@
     --color-whatsapp: #25d366;
     --color-whatsapp-hover: #1ebe5d;
 
-    /* Cores de texto */
+    --color-erro: #e05a5a;
+    --color-erro-claro: #ff8080;
+    --color-sucesso: #4caf7d;
+
+    --surface: rgba(255, 255, 255, 0.035);
+    --surface-forte: rgba(255, 255, 255, 0.06);
+    --surface-gradiente: linear-gradient(
+        160deg,
+        rgba(255, 255, 255, 0.05),
+        rgba(255, 255, 255, 0.015)
+    );
+
+    --border: rgba(255, 255, 255, 0.08);
+    --border-forte: rgba(255, 255, 255, 0.14);
+    --border-ouro: rgba(212, 175, 55, 0.35);
+    --border-ouro-suave: rgba(212, 175, 55, 0.16);
+
+    --gold-suave: rgba(212, 175, 55, 0.1);
+    --gold-suave-2: rgba(212, 175, 55, 0.05);
+
+    --gradiente-ouro: linear-gradient(
+        135deg,
+        var(--color-gold-light) 0%,
+        var(--color-gold) 45%,
+        var(--color-gold-dark) 100%
+    );
+
+    --sobre-ouro: #1a1400;
+
     --text-primary: var(--color-white);
     --text-secondary: var(--color-gray-light);
     --text-muted: var(--color-gray);
 
-    /* Tipografia */
-    --font-primary: "Montserrat", Arial, sans-serif;
+    --font-primary: "Montserrat", "Montserrat Reserva", "Segoe UI", Arial, sans-serif;
 
-    /* Larguras */
-    --container-width: 1200px;
+    --texto-xs: 0.78rem;
+    --texto-sm: 0.88rem;
+    --texto-base: 1rem;
+    --texto-lg: 1.08rem;
 
-    /* Espaçamentos */
+    --titulo-hero: clamp(1.85rem, 5.2vw, 4.4rem);
+    --titulo-secao: clamp(1.45rem, 3.6vw, 2.9rem);
+    --titulo-cartao: clamp(1.02rem, 1.6vw, 1.35rem);
+
+    --leading-apertado: 1.15;
+    --leading-normal: 1.6;
+    --leading-solto: 1.8;
+
+    --container-width: 1180px;
+    --container-estreito: 860px;
+    --container-padding: 24px;
+
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
     --spacing-md: 1.5rem;
@@ -38,21 +85,67 @@
     --spacing-xl: 3rem;
     --spacing-xxl: 5rem;
 
-    /* Bordas */
-    --radius-sm: 6px;
-    --radius-md: 12px;
-    --radius-lg: 20px;
+    --secao-espaco: clamp(2.4rem, 6vw, 7.5rem);
+    --secao-espaco-curto: clamp(1.8rem, 4.5vw, 5rem);
+
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
     --radius-full: 999px;
 
-    /* Sombras */
     --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
     --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.35);
-    --shadow-gold: 0 0 25px rgba(212, 175, 55, 0.25);
+    --shadow-lg: 0 26px 60px rgba(0, 0, 0, 0.45);
+    --shadow-gold: 0 0 28px rgba(212, 175, 55, 0.22);
 
-    /* Transições */
     --transition-default: 0.3s ease;
+    --transition-rapida: 0.18s ease;
+    --transition-suave: 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 
-    /* Camadas */
     --z-header: 1000;
     --z-menu: 1100;
+    --z-flutuante: 1200;
+
+    --altura-header: 76px;
+
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-right: env(safe-area-inset-right, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --safe-left: env(safe-area-inset-left, 0px);
+    --toque: 44px;
+}
+
+@media (max-width: 980px) {
+
+    :root {
+        --altura-header: 60px;
+        --container-padding: 16px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    :root {
+        --container-padding: 16px;
+    }
+
+}
+
+@media (max-width: 430px) {
+
+    :root {
+        --altura-header: 56px;
+        --container-padding: 12px;
+        --spacing-sm: 0.85rem;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    :root {
+        --container-padding: 10px;
+    }
+
 }

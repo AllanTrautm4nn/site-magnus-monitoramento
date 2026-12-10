@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente e segredos (nunca versionar)
+.env
+.env.*
+*.pem
+*.key
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+
+# Logs e temporários
+*.log
+npm-debug.log*
+*.tmp
+
+# Documentos internos do cliente
+*.docx
+*.xlsx

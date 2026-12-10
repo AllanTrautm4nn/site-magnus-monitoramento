@@ -1,6 +1,4 @@
-/* ==========================================================
-   RESET CSS
-========================================================== */
+
 
 *,
 *::before,
@@ -12,16 +10,28 @@
 
 html {
     scroll-behavior: smooth;
+
+    scroll-padding-top: calc(var(--altura-header) + var(--safe-top) + 16px);
+
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
 }
 
 body {
-    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: clip;
 }
 
 img,
-picture {
+picture,
+svg,
+video {
     display: block;
     max-width: 100%;
+}
+
+img {
+    height: auto;
 }
 
 a {
@@ -34,9 +44,17 @@ input,
 textarea,
 select {
     font: inherit;
+    color: inherit;
     border: none;
     outline: none;
     background: none;
+    max-width: 100%;
+}
+
+input,
+textarea,
+select {
+    min-width: 0;
 }
 
 button {
@@ -46,4 +64,56 @@ button {
 ul,
 ol {
     list-style: none;
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+
+::selection {
+    background: var(--color-gold);
+    color: var(--sobre-ouro);
+}
+
+* {
+    scrollbar-color: rgba(212, 175, 55, 0.35) transparent;
+    scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-black);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(212, 175, 55, 0.3);
+    border-radius: var(--radius-full);
+    border: 2px solid var(--color-black);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(212, 175, 55, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
 }

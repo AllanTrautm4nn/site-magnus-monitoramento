@@ -1,0 +1,15 @@
+{
+  "name": "site-magnus-monitoramento",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional e catálogo da Magnus Monitoramento, empresa de segurança eletrônica em Dourados (MS).",
+  "homepage": "https://magnusmonitoramento.com.br",
+  "scripts": {
+    "dev": "serve . -l 3000",
+    "build:css": "esbuild css/style.css --bundle --minify --outfile=css/site.min.css"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "serve": "^14.2.4"
+  }
+}

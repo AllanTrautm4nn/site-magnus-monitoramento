@@ -1,13 +1,16 @@
-/* ==========================================================
-   TIPOGRAFIA
-========================================================== */
+
 
 body {
     font-family: var(--font-primary);
+    font-size: var(--texto-base);
+    line-height: var(--leading-normal);
+
     color: var(--text-primary);
     background-color: var(--color-black);
-    line-height: 1.6;
+
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
 }
 
 h1,
@@ -18,37 +21,88 @@ h5,
 h6 {
     color: var(--text-primary);
     font-weight: 700;
-    line-height: 1.2;
+    line-height: var(--leading-apertado);
+
+    text-wrap: balance;
 }
 
 h1 {
-    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-size: var(--titulo-hero);
+    letter-spacing: -0.035em;
 }
 
 h2 {
-    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-size: var(--titulo-secao);
+    letter-spacing: -0.02em;
 }
 
 h3 {
-    font-size: clamp(1.4rem, 2vw, 2rem);
+    font-size: var(--titulo-cartao);
+    letter-spacing: -0.01em;
 }
 
 p {
     color: var(--text-secondary);
-    font-size: 1rem;
+    line-height: var(--leading-solto);
+    text-wrap: pretty;
 }
 
-strong {
+strong,
+b {
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.destaque-ouro {
     color: var(--color-gold);
 }
 
 .container {
-    box-sizing: border-box;
     width: 100%;
-    max-width: 1100px;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 24px;
-    padding-right: 24px;
+    max-width: var(--container-width);
+    margin-inline: auto;
+    padding-inline: var(--container-padding);
+    min-width: 0;
 }
 
+.container > * {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.container-estreito {
+    max-width: var(--container-estreito);
+}
+
+.apenas-leitor {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.pular-conteudo {
+    position: absolute;
+    top: -100px;
+    left: var(--spacing-sm);
+    z-index: var(--z-flutuante);
+
+    padding: 12px 20px;
+
+    background: var(--color-gold);
+    color: var(--sobre-ouro);
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+
+    transition: top var(--transition-rapida);
+}
+
+.pular-conteudo:focus {
+    top: var(--spacing-sm);
+}

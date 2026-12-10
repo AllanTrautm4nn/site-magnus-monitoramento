@@ -1,199 +1,220 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="sem-js">
 
 <head>
-    <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <title>Segurança Eletrônica 24h em Dourados (MS) | Magnus Monitoramento</title>
 
     <meta
         name="description"
-        content="Magnus Monitoramento - Soluções em monitoramento e segurança eletrônica."
+        content="Segurança eletrônica em Dourados (MS): câmeras, alarmes, cerca elétrica, interfone, controle de acesso e rede. Instalação, manutenção e atendimento 24h."
     >
 
-    <title>Magnus Monitoramento</title>
+    <meta name="theme-color" content="#050505">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="BR-MS">
+    <meta name="geo.placename" content="Dourados">
+
+    <link rel="canonical" href="https://magnusmonitoramento.com.br/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Magnus Monitoramento">
+    <meta property="og:title" content="Segurança Eletrônica 24h em Dourados (MS) | Magnus Monitoramento">
+    <meta property="og:description" content="Câmeras, alarmes, cercas, interfone, rede estruturada e monitoramento 24h em Dourados e região (MS). Orçamento sem compromisso.">
+    <meta property="og:url" content="https://magnusmonitoramento.com.br/">
+    <meta property="og:image" content="https://magnusmonitoramento.com.br/images/hero/monitoramento-hero.jpg">
+    <meta property="og:image:width" content="1400">
+    <meta property="og:image:height" content="1120">
+    <meta property="og:image:alt" content="Operador acompanhando as câmeras na central de monitoramento da Magnus">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Segurança eletrônica 24h em Dourados (MS) | Magnus">
+    <meta name="twitter:description" content="Câmeras, alarmes, cercas, interfone e rede. Projeto, instalação e atendimento 24h em Dourados e região (MS).">
+    <meta name="twitter:image" content="https://magnusmonitoramento.com.br/images/hero/monitoramento-hero.jpg">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="apple-touch-icon" href="/images/favicon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet"></noscript>
+
+    <link rel="stylesheet" href="/css/site.min.css?v=m23">
 
     <link
-        rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin
+        rel="preload"
+        as="image"
+        type="image/webp"
+        href="/images/hero/monitoramento-hero-650.webp"
+        imagesrcset="/images/hero/monitoramento-hero-650.webp 650w, /images/hero/monitoramento-hero-800.webp 800w, /images/hero/monitoramento-hero.webp 1400w"
+        imagesizes="(max-width: 980px) 92vw, 46vw"
+        fetchpriority="high"
     >
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet"
-    >
-
-    <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
->
-
-    <link
-        rel="stylesheet"
-        href="css/style.css"
-    >
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script>document.documentElement.classList.remove("sem-js");</script>
 
 </head>
 
 <body>
 
-    <!-- =========================================
-         CABEÇALHO
-    ========================================== -->
+    <a href="#conteudo" class="pular-conteudo">Pular para o conteúdo</a>
 
-    <header
-    id="site-header"
-    class="site-header"
->
+    <header id="site-header" class="site-header">
 
         <div class="container header-container">
 
-            <!-- Logo -->
-            <a
-                href="index.html"
-                class="brand"
-                aria-label="Ir para a página inicial"
-            >
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="header-painel">
+                <span class="menu-toggle-traco" aria-hidden="true"></span>
+            </button>
+
+            <a href="/" class="brand" aria-label="Magnus Monitoramento, ir para a página inicial">
+
                 <img
-                    src="images/logo/logo.png"
-                    alt="Magnus Monitoramento"
+                    src="/images/logo/magnus-escudo-128.webp"
+                    srcset="/images/logo/magnus-escudo-96.webp 76w, /images/logo/magnus-escudo-128.webp 102w, /images/logo/magnus-escudo-pequeno.webp 159w"
+                    sizes="46px"
+                    alt=""
                     class="brand-logo"
-                >
+                    width="102"
+                    height="128"
+                    decoding="async"
+                />
+
+                <span class="brand-texto">
+                    <span class="brand-nome">MAGNUS</span>
+                    <span class="brand-slogan">Monitoramento</span>
+                </span>
+
             </a>
 
-            <!-- Menu -->
-            <nav
-                class="main-navigation"
-                id="main-navigation"
-                aria-label="Navegação principal"
-            >
+            <a href="tel:+5567981217091" class="header-ligar" aria-label="Ligar para a Magnus: (67) 98121-7091">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 4.2 2 2 0 0 1 3.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+            </a>
 
-                <a
-                    href="index.html"
-                    class="active"
-                >
-                    Início
-                </a>
-
-                <a href="empresa.html">
-                    Empresa
-                </a>
-
-                <a href="servicos.html  ">
-                    Serviços
-                </a>
-
-                <a href="produtos.html">
-                    Produtos
-                </a>
-
-                <a href="contato.html">
-                    Contato
-                </a>
-
+            <div class="header-painel" id="header-painel">
+            <nav class="main-navigation" id="main-navigation" aria-label="Navegação principal">
+                <a href="/" class="active" aria-current="page">Início</a>
+                <a href="/empresa">Empresa</a>
+                <a href="/servicos">Serviços</a>
+                <a href="/produtos">Produtos</a>
+                <a href="/contato">Contato</a>
             </nav>
 
-            <!-- Botão -->
             <div class="header-actions">
 
-                <a
-                    href="#"
-                    class="button button-primary"
-                >
-                    Solicitar orçamento
+                <a href="#orcamento" class="button button-primary">
+                    Pedir orçamento
                 </a>
 
-                <button
-                    class="mobile-menu-button"
-                    id="mobile-menu-button"
-                    type="button"
-                    aria-label="Abrir menu"
-                >
-
-                    <span></span>
-                    <span></span>
-                    <span></span>
-
-                </button>
-
+            </div>
             </div>
 
         </div>
 
     </header>
 
-    <!-- =========================================
-         CONTEÚDO
-    ========================================== -->
+    <main id="conteudo">
 
-    <main>
-
-        <!-- =====================================
-             HERO
-        ====================================== -->
-
-        <section
-            class="hero"
-            id="inicio"
-        >
+        <section class="hero" id="inicio">
 
             <div class="container hero-container">
 
-                <!-- Coluna esquerda -->
-
                 <div class="hero-content">
 
-                    <span class="hero-label">
-                        Segurança eletrônica e monitoramento
-                    </span>
+                    <span class="hero-label">Dourados e região · Monitoramento 24 horas</span>
 
-                    <h1>
-                        Proteção inteligente para sua casa e empresa
-                    </h1>
+                    <h1>Proteção inteligente para sua <em>casa</em> e sua <em>empresa</em></h1>
 
                     <p>
-                        Soluções completas em câmeras, alarmes,
-                        cercas elétricas, motores de portão,
-                        automação e monitoramento.
+                        Projeto, instalação e manutenção de câmeras, alarmes, cercas elétricas, motores de portão, controle de acesso, interfone/videoporteiro e rede estruturada em Dourados e região. Usamos equipamentos de marcas confiáveis e
+                        acompanhamos o sistema depois da instalação.
                     </p>
 
                     <div class="hero-actions">
 
                         <a
-                            href="#"
-                            class="button button-primary"
+                            href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20um%20or%C3%A7amento."
+                            class="button button-primary button-grande"
+                            target="_blank"
+                            rel="noopener"
                         >
-                            Solicitar orçamento
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.16c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.79-1.1-4.56-3.95-4.7-4.13-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.63.48.24.55.8 1.9.87 2.04.07.14.12.3.02.48-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.23 1.37.28.14.44.12.6-.07.16-.19.69-.81.88-1.08.18-.28.37-.23.62-.14.25.09 1.6.75 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>
+                            Chamar no WhatsApp
                         </a>
 
-                        <a
-                            href="servicos.html"
-                            class="button button-secondary"
-                        >
-                            Conhecer serviços
+                        <a href="#orcamento" class="button button-secondary button-grande">
+                            Pedir orçamento
                         </a>
 
                     </div>
 
-                </div>
+                    <p class="hero-ligar">
+                        Prefere ligar? <a href="tel:+5567981217091">(67) 98121-7091</a> · atendimento 24 horas
+                    </p>
 
-                <!-- Coluna direita -->
+                    <ul class="selos">
+
+                        <li class="selo">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+                            Instalação com garantia
+                        </li>
+
+                        <li class="selo">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                            Atendimento 24 horas · orçamento e visita
+                        </li>
+
+                        <li class="selo">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7h-9M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+                            Projeto sob medida
+                        </li>
+
+                        <li class="selo">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Dourados e região (MS)
+                        </li>
+
+                    </ul>
+
+                </div>
 
                 <div class="hero-visual">
 
-                    <div class="hero-visual-placeholder">
-    <img
-        src="images/hero/monitoramento-hero.png"
-        alt="Central de monitoramento da Magnus"
-    >
-</div>
+                    <figure class="hero-moldura">
+
+                        <picture>
+
+                            <source
+                                type="image/webp"
+                                srcset="
+                                    /images/hero/monitoramento-hero-650.webp 650w, /images/hero/monitoramento-hero-800.webp 800w, /images/hero/monitoramento-hero.webp 1400w
+                                "
+                                sizes="(max-width: 980px) 92vw, 46vw"
+                            >
+
+                            <img
+                                src="/images/hero/monitoramento-hero-650.jpg"
+                                srcset="
+                                    /images/hero/monitoramento-hero-650.jpg 650w, /images/hero/monitoramento-hero-800.jpg 800w, /images/hero/monitoramento-hero.jpg 1400w
+                                "
+                                sizes="(max-width: 980px) 92vw, 46vw"
+                                alt="Operador acompanhando as câmeras na central de monitoramento da Magnus"
+                                width="1400"
+                                height="1120"
+                                decoding="async"
+                                fetchpriority="high"
+                            >
+
+                        </picture>
+
+                    </figure>
 
                 </div>
 
@@ -201,419 +222,1143 @@
 
         </section>
 
-        <!-- =========================================
-     SERVIÇOS
-========================================== -->
+        <section class="services" id="servicos">
 
-<section class="services" id="servicos">
+            <div class="container">
 
-    <div class="container">
+                <div class="section-header section-header-centro revelar">
 
-        <div class="section-header">
+                    <span class="section-subtitle">O que fazemos</span>
 
-            <span class="section-subtitle">
-                O que fazemos
-            </span>
+                    <h2 class="section-title">Soluções em segurança eletrônica em Dourados e região</h2>
 
-            <h2 class="section-title">
-                Soluções em segurança eletrônica
-            </h2>
+                    <p class="section-description">
+                        Instalamos e mantemos sistemas de segurança para residências, empresas e condomínios, do projeto ao suporte.
+                    </p>
 
-            <p class="section-description">
-                Instalamos e realizamos manutenção em sistemas de segurança
-                para residências, empresas e condomínios.
-            </p>
-
-        </div>
-
-        <div class="services-grid">
-
-            <article class="service-card">
-
-                <div class="service-icon">
-                    <i class="fa-solid fa-camera"></i>
                 </div>
 
-                <h3>Câmeras e CFTV</h3>
+                <div class="services-grid">
 
-                <p>
-                    Projeto, instalação e manutenção de câmeras para
-                    monitoramento interno e externo.
-                </p>
+                    <a href="/servicos#cftv" class="service-card revelar revelar-atraso-1">
 
-            </article>
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h13l4 3v7H2z"/><path d="M19 11h3v4h-3"/><circle cx="8" cy="12" r="2.5"/></svg>
+                        </div>
 
-            <article class="service-card">
+                        <div class="service-card-texto">
+                            <h3>Câmeras e CFTV</h3>
+                            <p>Monitoramento interno e externo, com acesso pelo celular.</p>
+                        </div>
 
-                <div class="service-icon">
-                    <i class="fa-solid fa-bell"></i>
+                    </a>
+
+                    <a href="/servicos#alarme" class="service-card revelar revelar-atraso-2">
+
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+                        </div>
+
+                        <div class="service-card-texto">
+                            <h3>Sistemas de alarme</h3>
+                            <p>Residencial e comercial, conforme a planta e a rotina do local.</p>
+                        </div>
+
+                    </a>
+
+                    <a href="/servicos#cerca-eletrica" class="service-card revelar revelar-atraso-3">
+
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-8 12h6l-2 8 8-12h-6z"/></svg>
+                        </div>
+
+                        <div class="service-card-texto">
+                            <h3>Cerca elétrica</h3>
+                            <p>Perímetro com central e sinalização dentro da norma.</p>
+                        </div>
+
+                    </a>
+
+                    <a href="/servicos#motor-portao" class="service-card revelar revelar-atraso-4">
+
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+                        </div>
+
+                        <div class="service-card-texto">
+                            <h3>Motores de portão</h3>
+                            <p>Deslizante, basculante e pivotante, com regulagem e manutenção.</p>
+                        </div>
+
+                    </a>
+
+                    <a href="/servicos#controle-acesso" class="service-card revelar revelar-atraso-5">
+
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+                        </div>
+
+                        <div class="service-card-texto">
+                            <h3>Automação e acesso</h3>
+                            <p>Fechadura, biometria, tags e interfonia.</p>
+                        </div>
+
+                    </a>
+
+                    <a href="/servicos#manutencao" class="service-card revelar revelar-atraso-6">
+
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0 5.9 5.9l-8.4 8.4a2.1 2.1 0 0 1-3-3z"/><path d="m17 3 4 4"/></svg>
+                        </div>
+
+                        <div class="service-card-texto">
+                            <h3>Manutenção técnica</h3>
+                            <p>Preventiva e corretiva em equipamentos de segurança.</p>
+                        </div>
+
+                    </a>
+
+                    <a href="/servicos#interfone" class="service-card revelar revelar-atraso-1">
+
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><rect x="9" y="5" width="6" height="5" rx="1"/><path d="M9 14h6M9 17h6"/></svg>
+                        </div>
+
+                        <div class="service-card-texto">
+                            <h3>Interfone e videoporteiro</h3>
+                            <p>Atendimento no portão, com imagem e abertura.</p>
+                        </div>
+
+                    </a>
+
+                    <a href="/servicos#rede" class="service-card revelar revelar-atraso-2">
+
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></svg>
+                        </div>
+
+                        <div class="service-card-texto">
+                            <h3>Rede estruturada</h3>
+                            <p>Cabeamento, MikroTik e IP fixo para câmeras e monitoramento.</p>
+                        </div>
+
+                    </a>
+
                 </div>
 
-                <h3>Sistemas de alarme</h3>
+            </div>
 
-                <p>
-                    Alarmes residenciais e comerciais configurados de
-                    acordo com as necessidades do local.
-                </p>
+        </section>
 
-            </article>
+        <section class="secao secao-clara secao-divisor" id="kits" aria-labelledby="kits-titulo">
 
-            <article class="service-card">
+            <div class="container">
 
-                <div class="service-icon">
-                    <i class="fa-solid fa-bolt"></i>
+                <div class="section-header section-header-centro revelar">
+                    <span class="section-subtitle">Kits prontos</span>
+                    <h2 class="section-title" id="kits-titulo">Escolha um ponto de partida</h2>
+                    <p class="section-description">
+                        Combinações mais pedidas em Dourados e região. Na visita técnica
+                        ajustamos quantidade e modelos ao seu imóvel, sem compromisso.
+                    </p>
                 </div>
 
-                <h3>Cerca elétrica</h3>
+                <div class="kits-grid">
 
-                <p>
-                    Instalação e manutenção de sistemas de proteção
-                    perimetral para imóveis.
-                </p>
+                    <article class="kit-card revelar revelar-atraso-1" id="kit-casa" aria-labelledby="kit-casa-titulo">
+                        <span class="kit-tag">Para residências</span>
+                        <h3 id="kit-casa-titulo">Casa protegida</h3>
+                        <p>Para quem quer ver a casa pelo celular e ser avisado se alguém entrar.</p>
+                        <ul class="kit-itens">
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Câmeras internas e externas com acesso pelo celular</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Alarme com sensores nas portas e janelas</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Opcional: cerca elétrica ou motor de portão</span></li>
+                        </ul>
+                        <div class="kit-acoes">
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20um%20or%C3%A7amento%20do%20kit%20Casa%20protegida%20(c%C3%A2meras%20%2B%20alarme)." class="button button-whatsapp button-bloco" target="_blank" rel="noopener" aria-label="Quero este kit Casa protegida: pedir orçamento no WhatsApp">Quero este kit</a>
+                            <a href="/contato?servico=C%C3%A2meras%2FCFTV#orcamento" class="link-seta" aria-label="Pedir pelo formulário o orçamento do kit Casa protegida">Pedir pelo formulário</a>
+                        </div>
+                    </article>
 
-            </article>
+                    <article class="kit-card revelar revelar-atraso-2" id="kit-comercio" aria-labelledby="kit-comercio-titulo">
+                        <span class="kit-tag">Para comércios e escritórios</span>
+                        <h3 id="kit-comercio-titulo">Comércio seguro</h3>
+                        <p>Para acompanhar caixa, estoque e entrada, mesmo fora do horário.</p>
+                        <ul class="kit-itens">
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Câmeras cobrindo caixa, estoque e entrada</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Alarme por setores, com aviso no celular</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Opcional: controle de acesso para funcionários</span></li>
+                        </ul>
+                        <div class="kit-acoes">
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20um%20or%C3%A7amento%20do%20kit%20Com%C3%A9rcio%20seguro%20(c%C3%A2meras%20%2B%20alarme%20%2B%20controle%20de%20acesso)." class="button button-whatsapp button-bloco" target="_blank" rel="noopener" aria-label="Quero este kit Comércio seguro: pedir orçamento no WhatsApp">Quero este kit</a>
+                            <a href="/contato?servico=C%C3%A2meras%2FCFTV#orcamento" class="link-seta" aria-label="Pedir pelo formulário o orçamento do kit Comércio seguro">Pedir pelo formulário</a>
+                        </div>
+                    </article>
 
-            <article class="service-card">
+                    <article class="kit-card revelar revelar-atraso-3" id="kit-condominio" aria-labelledby="kit-condominio-titulo">
+                        <span class="kit-tag">Para condomínios</span>
+                        <h3 id="kit-condominio-titulo">Condomínio</h3>
+                        <p>Para controlar quem entra e acompanhar as áreas comuns.</p>
+                        <ul class="kit-itens">
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Interfone ou videoporteiro na entrada</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Controle de acesso para moradores e visitantes</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Câmeras nas áreas comuns e cerca elétrica no perímetro</span></li>
+                        </ul>
+                        <div class="kit-acoes">
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20um%20or%C3%A7amento%20do%20kit%20Condom%C3%ADnio%20(videoporteiro%20%2B%20controle%20de%20acesso%20%2B%20c%C3%A2meras)." class="button button-whatsapp button-bloco" target="_blank" rel="noopener" aria-label="Quero este kit Condomínio: pedir orçamento no WhatsApp">Quero este kit</a>
+                            <a href="/contato?servico=Controle%20de%20acesso#orcamento" class="link-seta" aria-label="Pedir pelo formulário o orçamento do kit Condomínio">Pedir pelo formulário</a>
+                        </div>
+                    </article>
 
-                <div class="service-icon">
-                    <i class="fa-solid fa-gear"></i>
                 </div>
 
-                <h3>Motores de portão</h3>
-
-                <p>
-                    Instalação, regulagem e manutenção de automatizadores
-                    para diferentes modelos de portão.
+                <p class="kits-observacao">
+                    Os kits não têm preço fixo: o valor depende do tamanho do local, da
+                    quantidade de pontos e dos equipamentos escolhidos.
                 </p>
 
-            </article>
+            </div>
 
-            <article class="service-card">
+        </section>
 
-                <div class="service-icon">
-                    <i class="fa-solid fa-house"></i>
+        <section class="secao secao-escura" id="orcamento" aria-labelledby="orcamento-titulo">
+
+            <div class="container">
+
+                <div class="section-header section-header-centro revelar">
+                    <span class="section-subtitle">Orçamento sem compromisso</span>
+                    <h2 class="section-title" id="orcamento-titulo">Peça seu orçamento em 1 minuto</h2>
+                    <p class="section-description">
+                        Preencha os dados e a conversa abre no WhatsApp da Magnus com
+                        tudo pronto. Atendemos Dourados/MS e região.
+                    </p>
                 </div>
 
-                <h3>Automação</h3>
+                <div class="contato-grid">
 
-                <p>
-                    Soluções para automatizar acessos, equipamentos e
-                    sistemas de segurança.
-                </p>
+                    <div class="contato-painel revelar">
 
-            </article>
+                        <h3 class="contato-coluna-titulo">Prefere falar direto?</h3>
 
-            <article class="service-card">
+                        <p>Escolha o jeito mais fácil para você:</p>
 
-                <div class="service-icon">
-                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                        <div class="acoes-rapidas">
+
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20um%20or%C3%A7amento." class="button button-whatsapp button-grande" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.16c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.79-1.1-4.56-3.95-4.7-4.13-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.63.48.24.55.8 1.9.87 2.04.07.14.12.3.02.48-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.23 1.37.28.14.44.12.6-.07.16-.19.69-.81.88-1.08.18-.28.37-.23.62-.14.25.09 1.6.75 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>
+                                Chamar no WhatsApp
+                            </a>
+
+                            <a href="tel:+5567981217091" class="button button-secondary button-grande">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 4.2 2 2 0 0 1 3.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+                                Ligar: <span data-empresa-telefone>(67) 98121-7091</span>
+                            </a>
+
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20agendar%20uma%20visita%20t%C3%A9cnica." class="button button-secondary button-grande" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                                Agendar visita técnica
+                            </a>
+
+                        </div>
+
+                        <ul class="info-atendimento">
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <span><strong>Área de atendimento:</strong> Dourados/MS e região</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                                <span><strong>Atendimento, orçamento e visita:</strong> 24 horas, todos os dias</span>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                    <div class="contato-painel formulario-caixa revelar revelar-atraso-2">
+
+                        <h3 class="contato-coluna-titulo">Pedir orçamento</h3>
+
+                        <p>Leva menos de um minuto. Respondemos pelo WhatsApp.</p>
+
+                        <form id="form-orcamento-inicio" class="form-orcamento" data-orcamento-whatsapp data-origem="site-inicio" novalidate>
+
+                            <div class="campo-armadilha" hidden aria-hidden="true">
+                                <label for="orc-empresa-site">Não preencha este campo</label>
+                                <input type="text" id="orc-empresa-site" name="empresa_site" tabindex="-1" autocomplete="off">
+                            </div>
+
+                            <div class="linha-form">
+
+                                <div class="campo-form">
+                                    <label for="orc-nome">Nome <span class="obrigatorio" aria-hidden="true">*</span></label>
+                                    <input type="text" id="orc-nome" name="nome" autocomplete="name" maxlength="80" placeholder="Como podemos te chamar" required>
+                                    <p class="erro-campo" hidden></p>
+                                </div>
+
+                                <div class="campo-form">
+                                    <label for="orc-whatsapp">WhatsApp <span class="obrigatorio" aria-hidden="true">*</span></label>
+                                    <input type="tel" id="orc-whatsapp" name="whatsapp" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="(67) 99999-9999" required>
+                                    <p class="erro-campo" hidden></p>
+                                </div>
+
+                            </div>
+
+                            <div class="linha-form">
+
+                                <div class="campo-form">
+                                    <label for="orc-local">Cidade / bairro <span class="obrigatorio" aria-hidden="true">*</span></label>
+                                    <input type="text" id="orc-local" name="local" autocomplete="address-level2" maxlength="100" placeholder="Ex.: Dourados - Vila Rosa" required>
+                                    <p class="erro-campo" hidden></p>
+                                </div>
+
+                                <div class="campo-form">
+                                    <label for="orc-servico">Tipo de serviço <span class="obrigatorio" aria-hidden="true">*</span></label>
+                                    <select id="orc-servico" name="servico" required>
+                                        <option value="">Selecione...</option>
+                                        <option>Câmeras/CFTV</option>
+                                        <option>Alarme</option>
+                                        <option>Interfone/Videoporteiro</option>
+                                        <option>Controle de acesso</option>
+                                        <option>Cerca elétrica</option>
+                                        <option>Motor de portão</option>
+                                        <option>Rede estruturada</option>
+                                        <option>Manutenção</option>
+                                        <option>Outro</option>
+                                    </select>
+                                    <p class="erro-campo" hidden></p>
+                                </div>
+
+                            </div>
+
+                            <div class="campo-form">
+                                <label for="orc-mensagem">Mensagem (opcional)</label>
+                                <textarea id="orc-mensagem" name="mensagem" maxlength="1000" placeholder="Ex.: quero 4 câmeras na frente da casa e alarme nos fundos."></textarea>
+                                <p class="erro-campo" hidden></p>
+                            </div>
+
+                            <label class="campo-check">
+                                <input type="checkbox" name="visita" value="sim">
+                                <span>Quero agendar uma visita técnica</span>
+                            </label>
+
+                            <button type="submit" class="button button-whatsapp button-grande button-bloco">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.16c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.79-1.1-4.56-3.95-4.7-4.13-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.63.48.24.55.8 1.9.87 2.04.07.14.12.3.02.48-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.23 1.37.28.14.44.12.6-.07.16-.19.69-.81.88-1.08.18-.28.37-.23.62-.14.25.09 1.6.75 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>
+                                Enviar pedido pelo WhatsApp
+                            </button>
+
+                            <p class="form-observacao" data-aviso-envio role="status" hidden></p>
+
+                            <p class="form-observacao">
+                                Os campos com * são obrigatórios. Seus dados vão apenas para a conversa
+                                no WhatsApp da Magnus (<a href="/politica-de-privacidade">Política de Privacidade</a>).
+                            </p>
+
+                        </form>
+
+                    </div>
+
                 </div>
 
-                <h3>Manutenção técnica</h3>
+            </div>
 
-                <p>
-                    Diagnóstico e manutenção preventiva ou corretiva em
-                    equipamentos de segurança eletrônica.
+        </section>
+
+        <section class="about-preview" id="diferenciais">
+
+            <div class="container about-preview-container">
+
+                <div class="about-content revelar">
+
+                    <div class="section-header">
+
+                        <span class="section-subtitle">Por que a Magnus?</span>
+
+                        <h2 class="section-title">
+                            Segurança que continua funcionando depois da instalação
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Ajudamos residências, empresas e condomínios a proteger o que
+                        importa. Trabalhamos com equipamentos de marcas consolidadas, instalação com acabamento profissional e suporte técnico de
+                        quem atende o chamado.
+                    </p>
+
+                    <ul class="about-list">
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+                            Atendimento personalizado, do orçamento à entrega
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+                            Equipe técnica especializada em segurança eletrônica
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+                            Equipamentos Intelbras, Hikvision, JFL, PPA e outras marcas
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+                            Instalação com acabamento caprichado e cabeamento organizado
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+                            Manutenção preventiva para o sistema não falhar na hora errada
+                        </li>
+
+                    </ul>
+
+                    <a href="/empresa" class="link-seta">Conhecer a empresa</a>
+
+                </div>
+
+                <div class="about-image revelar revelar-atraso-2">
+
+                    <figure class="about-figura">
+
+                        <picture>
+
+                            <source
+                                type="image/webp"
+                                srcset="
+                                    /images/empresa/central-monitoramento-650.webp 650w, /images/empresa/central-monitoramento.webp 900w
+                                "
+                                sizes="(max-width: 900px) 92vw, 648px"
+                            >
+
+                            <img
+                                src="/images/empresa/central-monitoramento-650.jpg"
+                                srcset="
+                                    /images/empresa/central-monitoramento-650.jpg 650w, /images/empresa/central-monitoramento.jpg 900w
+                                "
+                                sizes="(max-width: 900px) 92vw, 648px"
+                                alt="Central de monitoramento da Magnus com câmeras em tela e painel de eventos"
+                                width="900"
+                                height="675"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                        </picture>
+
+                        <figcaption class="about-etiqueta">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+                            <span>Central de monitoramento acompanhando as imagens em tempo real</span>
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="brands" id="marcas">
+
+            <div class="container">
+
+                <div class="section-header section-header-centro revelar">
+
+                    <span class="section-subtitle">Marcas que trabalhamos</span>
+
+                    <h2 class="section-title">Equipamentos de fabricantes reconhecidos</h2>
+
+                    <p class="section-description">
+                        Marcas consolidadas no mercado de segurança eletrônica, automação e controle de acesso.
+                    </p>
+
+                </div>
+
+                <div class="brands-grid revelar">
+
+                    <div class="brand-card"><img src="/images/brands/intelbras.svg" alt="Intelbras" width="662" height="129" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/hikvision.svg" alt="Hikvision" width="270" height="35" loading="lazy"></div>
+
+                    <div class="brand-card"><img src="/images/brands/jfl.webp" alt="JFL Alarmes" width="270" height="270" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/hilook.svg" alt="HiLook" width="600" height="600" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/ppa.webp" alt="PPA" width="400" height="193" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/garen.svg" alt="Garen" width="1672" height="941" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/spa.webp" alt="SPA" width="500" height="200" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/dahua.svg" alt="Dahua" width="188" height="56" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/contel.webp" alt="Contel" width="358" height="122" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/paradox.webp" alt="Paradox" width="520" height="46" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/controlid.webp" alt="Control iD" width="426" height="72" loading="lazy"></div>
+                    <div class="brand-card"><img src="/images/brands/speedrite.webp" alt="Speedrite" width="500" height="136" loading="lazy"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="secao secao-escura secao-divisor" id="obras" aria-labelledby="obras-titulo">
+
+            <div class="container">
+
+                <div class="section-header section-header-centro revelar">
+                    <span class="section-subtitle">Trabalhos realizados</span>
+                    <h2 class="section-title" id="obras-titulo">Instalações da Magnus em Dourados e região</h2>
+                    <p class="section-description">
+                        Os tipos de obra que a nossa equipe faz no dia a dia, em casas, comércios e
+                        condomínios.<span class="obras-em-breve"> As fotos reais das instalações estão sendo separadas e entram aqui em breve.</span>
+                    </p>
+                </div>
+
+                <p class="obras-dica" aria-hidden="true">Arraste para o lado para ver mais &rarr;</p>
+
+                <div class="obras-grid" data-obras-reserva role="region" aria-label="Tipos de obra realizados" tabindex="0">
+
+                    <article class="obra-card revelar revelar-atraso-1" aria-labelledby="obra-cftv-titulo">
+                        <div class="obra-foto obra-foto-vazia" data-placeholder="foto-obra-cftv">
+                            <svg class="obra-foto-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h13l4 3v7H2z"/><path d="M19 11h3v4h-3"/><circle cx="8" cy="12" r="2.5"/></svg>
+                            <span>Foto real da obra em breve</span>
+                        </div>
+                        <div class="obra-texto">
+                            <span class="kit-tag">Câmeras e CFTV</span>
+                            <h3 id="obra-cftv-titulo">Instalação de câmeras</h3>
+                            <p>Câmeras cobrindo entradas, garagem e áreas de risco, com gravação e acesso pelo celular.</p>
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20%28se%C3%A7%C3%A3o%20Trabalhos%20realizados%29%20e%20quero%20um%20or%C3%A7amento%20de%20c%C3%A2meras%2FCFTV." class="link-seta" target="_blank" rel="noopener" aria-label="Quero algo parecido: pedir orçamento de câmeras/CFTV no WhatsApp">Quero algo parecido</a>
+                        </div>
+                    </article>
+
+                    <article class="obra-card revelar revelar-atraso-2" aria-labelledby="obra-alarme-titulo">
+                        <div class="obra-foto obra-foto-vazia" data-placeholder="foto-obra-alarme">
+                            <svg class="obra-foto-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+                            <span>Foto real da obra em breve</span>
+                        </div>
+                        <div class="obra-texto">
+                            <span class="kit-tag">Sistemas de alarme</span>
+                            <h3 id="obra-alarme-titulo">Alarme monitorado</h3>
+                            <p>Central, sensores em portas e janelas e aviso no celular quando alguém entra.</p>
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20%28se%C3%A7%C3%A3o%20Trabalhos%20realizados%29%20e%20quero%20um%20or%C3%A7amento%20de%20alarme." class="link-seta" target="_blank" rel="noopener" aria-label="Quero algo parecido: pedir orçamento de alarme no WhatsApp">Quero algo parecido</a>
+                        </div>
+                    </article>
+
+                    <article class="obra-card revelar revelar-atraso-3" aria-labelledby="obra-cerca-eletrica-titulo">
+                        <div class="obra-foto obra-foto-vazia" data-placeholder="foto-obra-cerca-eletrica">
+                            <svg class="obra-foto-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-8 12h6l-2 8 8-12h-6z"/></svg>
+                            <span>Foto real da obra em breve</span>
+                        </div>
+                        <div class="obra-texto">
+                            <span class="kit-tag">Cerca elétrica</span>
+                            <h3 id="obra-cerca-eletrica-titulo">Cerca no perímetro</h3>
+                            <p>Cerca elétrica com central, sirene e placas de advertência, instalada no muro.</p>
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20%28se%C3%A7%C3%A3o%20Trabalhos%20realizados%29%20e%20quero%20um%20or%C3%A7amento%20de%20cerca%20el%C3%A9trica." class="link-seta" target="_blank" rel="noopener" aria-label="Quero algo parecido: pedir orçamento de cerca elétrica no WhatsApp">Quero algo parecido</a>
+                        </div>
+                    </article>
+
+                    <article class="obra-card revelar revelar-atraso-1" aria-labelledby="obra-interfone-titulo">
+                        <div class="obra-foto obra-foto-vazia" data-placeholder="foto-obra-interfone">
+                            <svg class="obra-foto-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><rect x="9" y="5" width="6" height="5" rx="1"/><path d="M9 14h6M9 17h6"/></svg>
+                            <span>Foto real da obra em breve</span>
+                        </div>
+                        <div class="obra-texto">
+                            <span class="kit-tag">Interfone e videoporteiro</span>
+                            <h3 id="obra-interfone-titulo">Entrada com videoporteiro</h3>
+                            <p>Videoporteiro ou interfone na entrada, com abertura do portão e atendimento pelo celular.</p>
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20%28se%C3%A7%C3%A3o%20Trabalhos%20realizados%29%20e%20quero%20um%20or%C3%A7amento%20de%20interfone%2Fvideoporteiro." class="link-seta" target="_blank" rel="noopener" aria-label="Quero algo parecido: pedir orçamento de interfone/videoporteiro no WhatsApp">Quero algo parecido</a>
+                        </div>
+                    </article>
+
+                    <article class="obra-card revelar revelar-atraso-2" aria-labelledby="obra-motor-portao-titulo">
+                        <div class="obra-foto obra-foto-vazia" data-placeholder="foto-obra-motor-portao">
+                            <svg class="obra-foto-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+                            <span>Foto real da obra em breve</span>
+                        </div>
+                        <div class="obra-texto">
+                            <span class="kit-tag">Motores de portão</span>
+                            <h3 id="obra-motor-portao-titulo">Automação de portão</h3>
+                            <p>Motor de portão deslizante ou basculante, com controles e ajuste de fim de curso.</p>
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20%28se%C3%A7%C3%A3o%20Trabalhos%20realizados%29%20e%20quero%20um%20or%C3%A7amento%20de%20motor%20de%20port%C3%A3o." class="link-seta" target="_blank" rel="noopener" aria-label="Quero algo parecido: pedir orçamento de motor de portão no WhatsApp">Quero algo parecido</a>
+                        </div>
+                    </article>
+
+                    <article class="obra-card revelar revelar-atraso-3" aria-labelledby="obra-rede-titulo">
+                        <div class="obra-foto obra-foto-vazia" data-placeholder="foto-obra-rede">
+                            <svg class="obra-foto-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></svg>
+                            <span>Foto real da obra em breve</span>
+                        </div>
+                        <div class="obra-texto">
+                            <span class="kit-tag">Rede estruturada</span>
+                            <h3 id="obra-rede-titulo">Rede e cabeamento</h3>
+                            <p>Cabeamento organizado, rack e Wi-Fi estável para câmeras, gravador e computadores.</p>
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20%28se%C3%A7%C3%A3o%20Trabalhos%20realizados%29%20e%20quero%20um%20or%C3%A7amento%20de%20rede%20estruturada." class="link-seta" target="_blank" rel="noopener" aria-label="Quero algo parecido: pedir orçamento de rede estruturada no WhatsApp">Quero algo parecido</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="obras-rodape revelar">
+                    <a href="https://www.instagram.com/magnusmonitoramento" class="button button-secondary" target="_blank" rel="noopener" aria-label="Ver mais trabalhos no Instagram (abre em nova aba)">Ver mais trabalhos no Instagram</a>
+                    <a href="/contato#orcamento" class="link-seta">Pedir orçamento pelo formulário</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="secao secao-clara secao-divisor" id="manutencao" aria-labelledby="manutencao-titulo">
+
+            <div class="container">
+
+                <div class="section-header section-header-centro revelar">
+                    <span class="section-subtitle">Manutenção preventiva</span>
+                    <h2 class="section-title" id="manutencao-titulo">Plano de manutenção para o sistema não parar</h2>
+                    <p class="section-description">
+                        Câmera sem gravar, bateria do alarme fraca ou portão travando costumam
+                        dar sinal antes. Com revisões programadas, a Magnus encontra o problema
+                        antes que ele apareça na hora errada.
+                    </p>
+                </div>
+
+                <div class="manutencao-grid">
+
+                    <div class="manutencao-bloco revelar revelar-atraso-1">
+                        <h3>O que revisamos</h3>
+                        <ul class="kit-itens">
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Câmeras e gravador:</strong> Imagem, foco, gravação no HD e acesso pelo celular.</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Alarme:</strong> Sensores, bateria, sirene e aviso no celular.</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Cerca elétrica:</strong> Central, fios, isoladores e sinalização.</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Motor de portão:</strong> Regulagem, fim de curso e lubrificação.</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Interfone e controle de acesso:</strong> Chamada, imagem, abertura e cadastro de usuários.</span></li>
+                            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Rede e internet:</strong> Cabos, roteador/MikroTik e conexão das câmeras.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="manutencao-bloco revelar revelar-atraso-2">
+                        <h3>Como funciona</h3>
+                        <ol class="manutencao-passos">
+                            <li><strong>Avaliação</strong><span>Na visita técnica olhamos o que está instalado, mesmo que tenha sido feito por outra empresa.</span></li>
+                            <li><strong>Frequência combinada</strong><span>Definimos juntos a periodicidade das revisões conforme o tamanho e o uso do sistema.</span></li>
+                            <li><strong>Revisão no local</strong><span>Testamos, limpamos e ajustamos os equipamentos e avisamos o que precisa de atenção.</span></li>
+                            <li><strong>Suporte quando precisar</strong><span>Se algo falhar entre uma revisão e outra, é só chamar no WhatsApp.</span></li>
+                        </ol>
+                        <div class="manutencao-acoes">
+                            <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20saber%20sobre%20o%20plano%20de%20manuten%C3%A7%C3%A3o%20preventiva.%20Sistema%20instalado%3A%20" class="button button-whatsapp button-bloco" target="_blank" rel="noopener" aria-label="Quero o plano de manutenção preventiva: pedir no WhatsApp">Quero o plano de manutenção</a>
+                            <a href="/contato?servico=Manuten%C3%A7%C3%A3o#orcamento" class="link-seta" aria-label="Pedir pelo formulário o plano de manutenção preventiva">Pedir pelo formulário</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="kits-observacao">
+                    Atendemos sistemas de residências, comércios e condomínios em Dourados e região.
+                    A frequência e o valor do plano dependem da quantidade de equipamentos e são
+                    combinados antes de começar, sem compromisso.
                 </p>
 
-            </article>
+            </div>
 
-        </div>
+        </section>
 
-    </div>
+        <section class="secao secao-escura secao-divisor" id="suporte" aria-labelledby="suporte-titulo">
 
-</section>
+            <div class="container">
 
-<!-- =========================================
-     DIFERENCIAIS
-========================================== -->
+                <div class="section-header section-header-centro revelar">
+                    <span class="section-subtitle">Já é cliente Magnus?</span>
+                    <h2 class="section-title" id="suporte-titulo">Suporte técnico rápido</h2>
+                    <p class="section-description">
+                        Escolha o que está acontecendo e a conversa abre no WhatsApp
+                        com o problema já descrito. Atendimento 24 horas, todos os dias.
+                    </p>
+                </div>
 
-<section class="about-preview">
+                <div class="suporte-caixa revelar">
 
-    <div class="container about-preview-container">
+                    <div class="suporte-opcoes">
+                        <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20sou%20cliente%20da%20Magnus%20e%20preciso%20de%20suporte%20t%C3%A9cnico.%20Problema%3A%20c%C3%A2mera%20sem%20imagem%20ou%20gravador%20%28DVR%2FNVR%29%20offline." class="suporte-opcao" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg><span>Câmera sem imagem ou gravador offline</span></a>
+                        <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20sou%20cliente%20da%20Magnus%20e%20preciso%20de%20suporte%20t%C3%A9cnico.%20Problema%3A%20alarme%20disparando%20sozinho%20ou%20com%20falha." class="suporte-opcao" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg><span>Alarme disparando ou com falha</span></a>
+                        <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20sou%20cliente%20da%20Magnus%20e%20preciso%20de%20suporte%20t%C3%A9cnico.%20Problema%3A%20port%C3%A3o%20ou%20motor%20de%20port%C3%A3o%20travado." class="suporte-opcao" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg><span>Portão ou motor travado</span></a>
+                        <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20sou%20cliente%20da%20Magnus%20e%20preciso%20de%20suporte%20t%C3%A9cnico.%20Problema%3A%20interfone%2C%20videoporteiro%20ou%20controle%20de%20acesso." class="suporte-opcao" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg><span>Interfone ou controle de acesso</span></a>
+                        <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20sou%20cliente%20da%20Magnus%20e%20preciso%20de%20suporte%20t%C3%A9cnico.%20Problema%3A%20cerca%20el%C3%A9trica%20com%20falha%20ou%20disparando." class="suporte-opcao" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg><span>Cerca elétrica</span></a>
+                        <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20sou%20cliente%20da%20Magnus%20e%20preciso%20de%20suporte%20t%C3%A9cnico.%20Problema%3A%20" class="suporte-opcao" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg><span>Outro problema</span></a>
+                    </div>
 
-        <div class="about-content">
+                    <div class="suporte-dicas">
+                        <p><strong>Para agilizar, informe na conversa:</strong></p>
+                        <ul>
+                            <li>Seu nome ou o nome da empresa</li>
+                            <li>Endereço do local</li>
+                            <li>O que aconteceu e desde quando</li>
+                            <li>Se puder, uma foto ou vídeo curto do problema</li>
+                        </ul>
+                        <a href="tel:+5567981217091" class="button button-secondary">
+                            Prefere ligar? <span data-empresa-telefone>(67) 98121-7091</span>
+                        </a>
+                    </div>
 
-            <span class="section-subtitle">
-                Por que escolher a Magnus?
-            </span>
+                </div>
 
-            <h2 class="section-title">
-                Segurança, qualidade e atendimento que fazem a diferença.
-            </h2>
+                <div class="avaliacao-google revelar">
+                    <svg class="avaliacao-google-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>
+                    <div class="avaliacao-google-texto">
+                        <h3>Gostou do atendimento?</h3>
+                        <p>Sua avalia&ccedil;&atilde;o no Google ajuda outras fam&iacute;lias e empresas de Dourados e regi&atilde;o a escolher com seguran&ccedil;a. Leva menos de um minuto.</p>
+                    </div>
+                    <a href="https://share.google/fN4fcAdi0t0FNgTpL" class="button button-primary" target="_blank" rel="noopener" aria-label="Avaliar no Google (abre em nova aba)">Avaliar no Google</a>
+                </div>
 
-            <p>
-                Há anos ajudamos residências, empresas e condomínios a proteger
-                o que realmente importa. Trabalhamos com equipamentos de qualidade,
-                instalação profissional e suporte técnico especializado para
-                entregar soluções completas em segurança eletrônica.
-            </p>
+            </div>
 
-            <ul class="about-list">
+        </section>
 
-                <li>
-                    <i class="fa-solid fa-circle-check"></i>
-                    Atendimento personalizado.
-                </li>
+        <section class="secao secao-clara" id="faq" aria-labelledby="faq-titulo">
 
-                <li>
-                    <i class="fa-solid fa-circle-check"></i>
-                    Equipe técnica especializada.
-                </li>
+            <div class="container">
 
-                <li>
-                    <i class="fa-solid fa-circle-check"></i>
-                    Equipamentos das melhores marcas.
-                </li>
+                <div class="section-header section-header-centro revelar">
+                    <span class="section-subtitle">Dúvidas frequentes</span>
+                    <h2 class="section-title" id="faq-titulo">Perguntas sobre segurança eletrônica em Dourados</h2>
+                    <p class="section-description">
+                        Respostas diretas sobre atendimento, orçamento, monitoramento
+                        e instalação na região de Dourados (MS).
+                    </p>
+                </div>
 
-                <li>
-                    <i class="fa-solid fa-circle-check"></i>
-                    Instalação com acabamento profissional.
-                </li>
+                <div class="faq-lista revelar">
 
-                <li>
-                    <i class="fa-solid fa-circle-check"></i>
-                    Manutenção preventiva e corretiva.
-                </li>
+                    <details class="faq-item">
+                        <summary>A Magnus atende Dourados e região?</summary>
+                        <div class="faq-resposta">
+                            <p>
+                                Sim. Atendemos Dourados (MS) e as cidades de Amambai, Caarapó, Deodápolis, Douradina, Fátima do Sul, Glória de Dourados, Itaporã, Ivinhema, Jateí, Laguna Carapã, Nova Andradina, Rio Brilhante, Sete Quedas e Vicentina,
+                                com visita técnica, instalação e suporte. Nossa base fica
+                                na R. João Paulo Garcete, 4570 - Vila Rosa, Dourados - MS.
+                            </p>
+                        </div>
+                    </details>
 
-            </ul>
+                    <details class="faq-item">
+                        <summary>O atendimento é 24 horas?</summary>
+                        <div class="faq-resposta">
+                            <p>
+                                Sim. O monitoramento e o atendimento funcionam 24 horas
+                                por dia, todos os dias, inclusive para pedir orçamento e
+                                agendar visita técnica.
+                            </p>
+                        </div>
+                    </details>
 
-        </div>
+                    <details class="faq-item">
+                        <summary>Como funciona o orçamento de câmeras e alarmes?</summary>
+                        <div class="faq-resposta">
+                            <p>
+                                Você conta o que precisa proteger (casa, comércio ou
+                                condomínio). A gente avalia o local, indica a solução e
+                                apresenta o valor antes de instalar qualquer coisa, sem compromisso.
+                            </p>
+                        </div>
+                    </details>
 
-        <div class="about-image">
+                    <details class="faq-item">
+                        <summary>Quais serviços de segurança eletrônica vocês fazem?</summary>
+                        <div class="faq-resposta">
+                            <p>
+                                CFTV e câmeras, alarmes, cercas elétricas, motores de
+                                portão, controle de acesso, interfone e videoporteiro,
+                                rede estruturada e manutenção preventiva.
+                                Do projeto à instalação, com equipamentos de marcas
+                                reconhecidas no mercado.
+                            </p>
+                        </div>
+                    </details>
 
-            <div class="about-placeholder">
+                    <details class="faq-item">
+                        <summary>Consigo ver as câmeras pelo celular?</summary>
+                        <div class="faq-resposta">
+                            <p>
+                                Sim. Nos projetos de CFTV configuramos o acesso remoto
+                                para você acompanhar as imagens pelo celular, com
+                                orientação de uso no dia da entrega.
+                            </p>
+                        </div>
+                    </details>
 
-                FOTO DA EMPRESA
+                    <details class="faq-item">
+                        <summary>Vocês fazem manutenção de sistemas já instalados?</summary>
+                        <div class="faq-resposta">
+                            <p>
+                                Fazemos. Revisamos câmeras, alarmes, cercas e motores, corrigimos falhas e orientamos ajustes para o sistema
+                                não deixar de funcionar na hora em que mais precisa. Também temos
+                                <a href="#manutencao">plano de manutenção preventiva</a> com revisões programadas.
+                            </p>
+                        </div>
+                    </details>
 
+                    <details class="faq-item">
+                        <summary>Como falar com a Magnus para pedir um orçamento?</summary>
+                        <div class="faq-resposta">
+                            <p>
+                                Pelo WhatsApp <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20um%20or%C3%A7amento.">(67) 98121-7091</a>, pelo telefone, pelo e-mail
+                                <a href="mailto:magnussegurancaeletronica@gmail.com">magnussegurancaeletronica@gmail.com</a>
+                                ou pela página de <a href="/contato">contato</a>.
+                                Atendemos residências, empresas e condomínios.
+                            </p>
+                        </div>
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="secao-curta secao-escura">
+
+            <div class="container">
+
+                <div class="faixa-cta revelar">
+
+                    <h2>Quer um orçamento sem compromisso?</h2>
+
+                    <p>
+                        Conte o que você precisa proteger. A gente avalia o local, sugere a solução e explica o custo antes de qualquer coisa.
+                    </p>
+
+                    <div class="faixa-cta-acoes">
+
+                        <a
+                            href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20um%20or%C3%A7amento."
+                            class="button button-whatsapp button-grande"
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.16c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.79-1.1-4.56-3.95-4.7-4.13-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.63.48.24.55.8 1.9.87 2.04.07.14.12.3.02.48-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.23 1.37.28.14.44.12.6-.07.16-.19.69-.81.88-1.08.18-.28.37-.23.62-.14.25.09 1.6.75 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>
+                            Chamar no WhatsApp
+                        </a>
+
+                        <a href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20agendar%20uma%20visita%20t%C3%A9cnica." class="button button-secondary button-grande" target="_blank" rel="noopener">
+                            Agendar visita técnica
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-coluna-marca">
+
+                    <div class="footer-marca">
+
+                        <img
+                            src="/images/logo/magnus-escudo-128.webp"
+                            srcset="/images/logo/magnus-escudo-96.webp 76w, /images/logo/magnus-escudo-128.webp 102w, /images/logo/magnus-escudo-pequeno.webp 159w"
+                            sizes="62px"
+                            alt=""
+                            class="footer-logo"
+                            width="102"
+                            height="128"
+                            loading="lazy"
+                            decoding="async"
+                        />
+
+                        <span class="footer-marca-texto">
+                            <span class="footer-marca-nome">MAGNUS</span>
+                            <span class="footer-marca-slogan">Monitoramento</span>
+                        </span>
+
+                    </div>
+
+                    <p class="footer-sobre">
+                        Especialistas em segurança eletrônica, com soluções em CFTV, alarmes, cercas elétricas, motores para portões, controle
+                        de acesso, interfone/videoporteiro e rede estruturada.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Navegação</h3>
+
+                    <nav class="footer-links" aria-label="Links do rodapé">
+                        <a href="/">Início</a>
+                        <a href="/empresa">Empresa</a>
+                        <a href="/servicos">Serviços</a>
+                        <a href="/produtos">Produtos</a>
+                        <a href="/contato">Contato</a>
+                        <a href="/#suporte">Suporte para clientes</a>
+                        <a href="/#manutencao">Plano de manutenção</a>
+                        <a href="/#faq">Dúvidas frequentes</a>
+                        <a href="/politica-de-privacidade">Política de Privacidade</a>
+                    </nav>
+
+                </div>
+
+                <div>
+
+                    <h3>Contato</h3>
+
+                    <ul class="footer-contato">
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 4.2 2 2 0 0 1 3.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+                            <a href="tel:+5567981217091">(67) 98121-7091</a>
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+                            <a href="mailto:magnussegurancaeletronica@gmail.com">magnussegurancaeletronica@gmail.com</a>
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <a href="https://maps.app.goo.gl/StVm2JubpwC4C2oY7" target="_blank" rel="noopener">R. João Paulo Garcete, 4570 - Vila Rosa, Dourados - MS, 79831-070</a>
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            Atendimento 24 horas · orçamento e visita
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+                            <a href="https://share.google/fN4fcAdi0t0FNgTpL" target="_blank" rel="noopener">Google Meu Negócio</a>
+                        </li>
+
+                    </ul>
+
+                    <div class="footer-redes">
+
+                        <a
+                            href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20um%20or%C3%A7amento."
+                            class="footer-rede"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="WhatsApp da Magnus Monitoramento"
+                        >
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.16c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.79-1.1-4.56-3.95-4.7-4.13-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.63.48.24.55.8 1.9.87 2.04.07.14.12.3.02.48-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.23 1.37.28.14.44.12.6-.07.16-.19.69-.81.88-1.08.18-.28.37-.23.62-.14.25.09 1.6.75 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>
+                        </a>
+
+                        <a
+                            href="https://www.instagram.com/magnusmonitoramento"
+                            class="footer-rede footer-rede-instagram"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Instagram da Magnus Monitoramento"
+                        >
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069ZM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0Zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881Z"/></svg>
+                        </a>
+
+                        <a href="mailto:magnussegurancaeletronica@gmail.com" class="footer-rede" aria-label="Enviar e-mail para a Magnus Monitoramento">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-area">
+                <h3>Área de atendimento</h3>
+                <p>Atendemos Dourados e região (MS): Dourados, Amambai, Caarapó, Deodápolis, Douradina, Fátima do Sul, Glória de Dourados, Itaporã, Ivinhema, Jateí, Laguna Carapã, Nova Andradina, Rio Brilhante, Sete Quedas e Vicentina.</p>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span data-ano>2026</span> Magnus Monitoramento. Todos os direitos reservados.</span>
+                <span class="footer-bottom-links">
+                    <a href="/politica-de-privacidade">Política de Privacidade</a>
+                </span>
             </div>
 
         </div>
 
-    </div>
+    </footer>
 
-</section>
-
-<!-- ==========================================
-     MARCAS
-========================================== -->
-
-<section class="brands">
-
-    <div class="container">
-
-        <div class="section-header">
-
-            <span class="section-subtitle">
-                Marcas que trabalhamos
-            </span>
-
-            <h2 class="section-title">
-                Equipamentos de fabricantes reconhecidos
-            </h2>
-
-            <p class="section-description">
-                Trabalhamos com marcas consolidadas no mercado de segurança
-                eletrônica, automação e controle de acesso.
-            </p>
-
-        </div>
-
-        <div class="brands-grid">
-
-    <div class="brand-card">
-        <img src="images/brands/intelbras.svg" alt="Intelbras">
-    </div>
-
-    <div class="brand-card">
-        <img src="images/brands/hikvision.svg" alt="Hikvision">
-    </div>
-
-    <div class="brand-card">
-    <img class="brand-logo brand-logo--small"
-         src="images/brands/jfl.svg"
-         alt="JFL Alarmes">
-</div>
-
-    <div class="brand-card">
-    <img class="brand-logo brand-logo--large"
-         src="images/brands/hilook.svg"
-         alt="HiLook">
-</div>
-
-    <div class="brand-card">
-    <img class="brand-logo brand-logo--large"
-         src="images/brands/ppa.svg"
-         alt="PPA">
-</div>
-
-    <div class="brand-card">
-        <img src="images/brands/garen.svg" alt="Garen">
-    </div>
-
-    <div class="brand-card">
-        <img src="images/brands/spa.svg" alt="SPA">
-    </div>
-
-    <div class="brand-card">
-        <img src="images/brands/dahua.svg" alt="Dahua">
-    </div>
-
-    <div class="brand-card">
-        <img src="images/brands/contel.svg" alt="Contel">
-    </div>
-
-    <div class="brand-card">
-    <img class="brand-logo brand-logo--small"
-         src="images/brands/paradox.svg"
-         alt="Paradox">
-</div>
-
-    <div class="brand-card">
-        <img src="images/brands/controlid.svg" alt="Control iD">
-    </div>
-
-    <div class="brand-card">
-        <img src="images/brands/speedrite.svg" alt="Speedrite">
-    </div>
-
-</div>
-
-    </div>
-
-</section>
-
-<footer class="footer">
-
-    <div class="container footer-grid">
-
-        <div class="footer-coluna footer-empresa">
-
-            <img
-                src="images/logo/logo.png"
-                alt="Magnus Monitoramento"
-                class="footer-logo"
-            >
-
-
-        </div>
-
-        <div class="footer-coluna">
-
-            <h3>Links</h3>
-
-            <nav class="footer-links" aria-label="Links do rodapé">
-
-                <a href="index.html">Início</a>
-                <a href="empresa.html">Empresa</a>
-                <a href="servicos.html">Serviços</a>
-                <a href="produtos.html">Produtos</a>
-                <a href="contato.html">Contato</a>
-
-            </nav>
-
-        </div>
-
-        <div class="footer-coluna">
-
-            <h3>Contato</h3>
-
-            <div class="footer-contato">
-
-                <p class="footer-item">
-    <i class="fa-solid fa-location-dot"></i>
-    Dourados - MS
-        </p>
-
-                <p class="footer-item">
-    <i class="fa-solid fa-phone"></i>
-    (67) 99637-7254
-                </p>
-
-<p class="footer-item">
-
-    <i class="fa-regular fa-envelope"></i>
-
-    <a href="mailto:contato@magnusmonitoramento.com.br">
-        contato@magnusmonitoramento.com.br
+    <a
+        href="https://wa.me/5567981217091?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Magnus%20e%20quero%20um%20or%C3%A7amento."
+        class="whatsapp-flutuante"
+        target="_blank"
+        rel="noopener"
+        aria-label="Chamar a Magnus no WhatsApp e pedir orçamento"
+        title="Chamar no WhatsApp"
+    >
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.16c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.79-1.1-4.56-3.95-4.7-4.13-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.63.48.24.55.8 1.9.87 2.04.07.14.12.3.02.48-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.23 1.37.28.14.44.12.6-.07.16-.19.69-.81.88-1.08.18-.28.37-.23.62-.14.25.09 1.6.75 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>
     </a>
 
-</p>
+    <script src="/js/main.js?v=m3"></script>
+    <script src="/js/contato.js?v=20261209"></script>
 
-                <p>
-                    📷
-                    <a
-                        href="https://www.instagram.com/SEU_USUARIO"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        @SEU_USUARIO
-                    </a>
-                </p>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "LocalBusiness",
+                "@id": "https://magnusmonitoramento.com.br/#negocio",
+                "name": "Magnus Monitoramento",
+                "description": "Segurança eletrônica e monitoramento 24 horas em Dourados e região (MS): câmeras (CFTV), alarmes, cercas elétricas, motores de portão, controle de acesso, interfone/videoporteiro e rede estruturada.",
+                "url": "https://magnusmonitoramento.com.br/",
+                "logo": "https://magnusmonitoramento.com.br/images/logo/magnus-escudo.webp",
+                "image": [
+                    "https://magnusmonitoramento.com.br/images/hero/monitoramento-hero.jpg",
+                    "https://magnusmonitoramento.com.br/images/logo/magnus-escudo.webp"
+                ],
+                "telephone": "+55-67-98121-7091",
+                "email": "magnussegurancaeletronica@gmail.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Rua João Paulo Garcete, 4570 - Vila Rosa",
+                    "addressLocality": "Dourados",
+                    "addressRegion": "MS",
+                    "postalCode": "79831-070",
+                    "addressCountry": "BR"
+                },
+                "hasMap": "https://maps.app.goo.gl/StVm2JubpwC4C2oY7",
+                "areaServed": [
+                    { "@type": "City", "name": "Dourados", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Amambai", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Caarapó", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Deodápolis", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Douradina", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Fátima do Sul", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Glória de Dourados", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Itaporã", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Ivinhema", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Jateí", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Laguna Carapã", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Nova Andradina", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Rio Brilhante", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Sete Quedas", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } },
+                    { "@type": "City", "name": "Vicentina", "containedInPlace": { "@type": "State", "name": "Mato Grosso do Sul" } }
+                ],
+                "openingHoursSpecification": {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday",
+                        "Friday",
+                        "Saturday",
+                        "Sunday"
+                    ],
+                    "opens": "00:00",
+                    "closes": "23:59"
+                },
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "telephone": "+55-67-98121-7091",
+                    "email": "magnussegurancaeletronica@gmail.com",
+                    "contactType": "customer service",
+                    "areaServed": "BR",
+                    "availableLanguage": "Portuguese",
+                    "hoursAvailable": {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday",
+                            "Sunday"
+                        ],
+                        "opens": "00:00",
+                        "closes": "23:59"
+                    }
+                },
+                "sameAs": [
+                    "https://www.instagram.com/magnusmonitoramento",
+                    "https://share.google/fN4fcAdi0t0FNgTpL"
+                ]
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://magnusmonitoramento.com.br/#site",
+                "url": "https://magnusmonitoramento.com.br/",
+                "name": "Magnus Monitoramento",
+                "publisher": {
+                    "@id": "https://magnusmonitoramento.com.br/#negocio"
+                },
+                "inLanguage": "pt-BR"
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://magnusmonitoramento.com.br/#faq",
+                "inLanguage": "pt-BR",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "A Magnus atende Dourados e região?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sim. Atendemos Dourados (MS) e as cidades de Amambai, Caarapó, Deodápolis, Douradina, Fátima do Sul, Glória de Dourados, Itaporã, Ivinhema, Jateí, Laguna Carapã, Nova Andradina, Rio Brilhante, Sete Quedas e Vicentina, com visita técnica, instalação e suporte. Nossa base fica na R. João Paulo Garcete, 4570 - Vila Rosa, Dourados - MS."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "O atendimento é 24 horas?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sim. O monitoramento e o atendimento funcionam 24 horas por dia, todos os dias, inclusive para pedir orçamento e agendar visita técnica."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Como funciona o orçamento de câmeras e alarmes?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Você conta o que precisa proteger (casa, comércio ou condomínio). A gente avalia o local, indica a solução e apresenta o valor antes de instalar qualquer coisa, sem compromisso."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Quais serviços de segurança eletrônica vocês fazem?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "CFTV e câmeras, alarmes, cercas elétricas, motores de portão, controle de acesso, interfone e videoporteiro, rede estruturada e manutenção preventiva. Do projeto à instalação, com equipamentos de marcas reconhecidas no mercado."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Consigo ver as câmeras pelo celular?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Sim. Nos projetos de CFTV configuramos o acesso remoto para você acompanhar as imagens pelo celular, com orientação de uso no dia da entrega."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Vocês fazem manutenção de sistemas já instalados?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Fazemos. Revisamos câmeras, alarmes, cercas e motores, corrigimos falhas e orientamos ajustes para o sistema não deixar de funcionar na hora em que mais precisa. Também temos plano de manutenção preventiva com revisões programadas."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Como falar com a Magnus para pedir um orçamento?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Pelo WhatsApp (67) 98121-7091, pelo telefone, pelo e-mail magnussegurancaeletronica@gmail.com ou pela página de contato. Atendemos residências, empresas e condomínios."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
 
-            </div>
-
-        </div>
-
-        <div class="footer-coluna footer-localizacao">
-
-            <h3>Localização</h3>
-
-            <div class="footer-mapa">
-
-                <iframe
-                    src="https://www.google.com/maps?q=Sua+cidade&output=embed"
-                    title="Localização da Magnus Monitoramento"
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"
-                ></iframe>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <div class="container footer-orcamento">
-
-        <div>
-
-            <h3>Precisa de uma solução em segurança?</h3>
-
-            <p>Solicite um orçamento sem compromisso.</p>
-
-        </div>
-
-        <a
-            href="https://wa.me/5500000000000"
-            class="btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            Solicitar orçamento pelo WhatsApp
-        </a>
-
-    </div>
-
-    <div class="footer-bottom">
-
-        <div class="container footer-bottom-conteudo">
-
-            <p>
-                © 2026 Magnus Monitoramento. Todos os direitos reservados.
-            </p>
-
-            <a href="politica-privacidade.html">
-                Política de Privacidade
-            </a>
-
-        </div>
-
-    </div>
-
-</footer>
-
-<script src="js/main.js"></script>
 </body>
 
 </html>
